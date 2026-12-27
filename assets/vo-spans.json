@@ -1,0 +1,318 @@
+{
+ "voice": "Google Translate TTS (vi-VN, nữ)",
+ "total": 120,
+ "spans": [
+  {
+   "id": "intro-1",
+   "start": 0.35,
+   "end": 3.282,
+   "tempo": 1.021,
+   "dur": 2.932,
+   "text": "Cày thuê Blox Fruits giá rẻ, nhanh gọn!"
+  },
+  {
+   "id": "intro-2",
+   "start": 3.55,
+   "end": 6.357,
+   "tempo": 1,
+   "dur": 2.807,
+   "text": "Tờ Nhân Gear 5 Shop — Royal Gaming!"
+  },
+  {
+   "id": "bill-kiem",
+   "start": 6.8,
+   "end": 9.737,
+   "tempo": 1.023,
+   "dur": 2.937,
+   "text": "Mục một: Kiếm và vật phẩm — chín lựa chọn!"
+  },
+  {
+   "id": "card-kiem-1",
+   "start": 10.16,
+   "end": 12.759,
+   "tempo": 1.145,
+   "dur": 2.599,
+   "text": "Full Vỏ, một trăm năm mươi nghìn, hàng hot!"
+  },
+  {
+   "id": "card-kiem-2",
+   "start": 12.96,
+   "end": 14.696,
+   "tempo": 1,
+   "dur": 1.736,
+   "text": "Lấy Good chỉ hai mươi nghìn!"
+  },
+  {
+   "id": "card-kiem-3",
+   "start": 15.76,
+   "end": 18.34,
+   "tempo": 1.044,
+   "dur": 2.58,
+   "text": "Huyết Quỷ Thuật mười nghìn, chưa gồm tim!"
+  },
+  {
+   "id": "card-kiem-4",
+   "start": 18.56,
+   "end": 20.795,
+   "tempo": 1,
+   "dur": 2.235,
+   "text": "Combat V2 — ba mươi nghìn!"
+  },
+  {
+   "id": "card-kiem-5",
+   "start": 21.36,
+   "end": 23.96,
+   "tempo": 1.247,
+   "dur": 2.6,
+   "text": "Song Kiếm CDK — ba mươi nghìn, best!"
+  },
+  {
+   "id": "card-kiem-6",
+   "start": 24.16,
+   "end": 26.362,
+   "tempo": 1,
+   "dur": 2.202,
+   "text": "Tam Bảo Kiếm Full — bốn mươi nghìn!"
+  },
+  {
+   "id": "card-kiem-7",
+   "start": 26.96,
+   "end": 29.538,
+   "tempo": 1.077,
+   "dur": 2.579,
+   "text": "Yama hay Tusita — chỉ mười nghìn!"
+  },
+  {
+   "id": "card-kiem-8",
+   "start": 29.76,
+   "end": 32.343,
+   "tempo": 1.038,
+   "dur": 2.583,
+   "text": "Lưỡi Hái hay Gitar — mười lăm nghìn!"
+  },
+  {
+   "id": "card-kiem-9",
+   "start": 32.44,
+   "end": 35.521,
+   "tempo": 1.323,
+   "dur": 3.081,
+   "text": "Mỏ Neo, Dragon Stom, Dragon Huts — ba mươi nghìn!"
+  },
+  {
+   "id": "bill-beli",
+   "start": 35.67,
+   "end": 38.542,
+   "tempo": 1.163,
+   "dur": 2.873,
+   "text": "Mục hai: Cày tiền và Beli — bốn gói!"
+  },
+  {
+   "id": "card-beli-1",
+   "start": 38.86,
+   "end": 41.199,
+   "tempo": 1,
+   "dur": 2.339,
+   "text": "Beli mười triệu — chỉ năm nghìn!"
+  },
+  {
+   "id": "card-beli-2",
+   "start": 41.66,
+   "end": 43.95,
+   "tempo": 1,
+   "dur": 2.29,
+   "text": "Beli hai mươi triệu — mười nghìn!"
+  },
+  {
+   "id": "card-beli-3",
+   "start": 44.46,
+   "end": 47.063,
+   "tempo": 1.224,
+   "dur": 2.603,
+   "text": "Beli ba mươi triệu — mười lăm nghìn, hàng hot!"
+  },
+  {
+   "id": "card-beli-4",
+   "start": 47.26,
+   "end": 49.864,
+   "tempo": 1.309,
+   "dur": 2.604,
+   "text": "Beli bốn mươi triệu, hai mươi nghìn — giàu sụ!"
+  },
+  {
+   "id": "bill-raid",
+   "start": 50.2,
+   "end": 53.142,
+   "tempo": 1.19,
+   "dur": 2.942,
+   "text": "Mục ba: Sea Event và Raid — năm dịch vụ!"
+  },
+  {
+   "id": "card-raid-1",
+   "start": 53.56,
+   "end": 55.262,
+   "tempo": 1,
+   "dur": 1.702,
+   "text": "Raid Thường — mười nghìn!"
+  },
+  {
+   "id": "card-raid-2",
+   "start": 56.36,
+   "end": 58.337,
+   "tempo": 1,
+   "dur": 1.977,
+   "text": "Raid Mochi — hai mươi nghìn!"
+  },
+  {
+   "id": "card-raid-3",
+   "start": 59.16,
+   "end": 61.746,
+   "tempo": 1.166,
+   "dur": 2.586,
+   "text": "Lôi V2 — bốn mươi nghìn, cực cháy!"
+  },
+  {
+   "id": "card-raid-4",
+   "start": 61.96,
+   "end": 64.549,
+   "tempo": 1.281,
+   "dur": 2.589,
+   "text": "Control V2 một trăm năm mươi nghìn, hàng best!"
+  },
+  {
+   "id": "card-raid-5",
+   "start": 64.76,
+   "end": 67.347,
+   "tempo": 1.239,
+   "dur": 2.587,
+   "text": "Kéo Tym về Tiki hoặc Hidra — hai mươi nghìn!"
+  },
+  {
+   "id": "bill-cap",
+   "start": 67.7,
+   "end": 70.649,
+   "tempo": 1.293,
+   "dur": 2.949,
+   "text": "Mục bốn: Cày cấp và Tộc V4 — chín dịch vụ!"
+  },
+  {
+   "id": "card-cap-1",
+   "start": 71.06,
+   "end": 72.988,
+   "tempo": 1,
+   "dur": 1.928,
+   "text": "Gạt Cần — hai mươi lăm nghìn!"
+  },
+  {
+   "id": "card-cap-2",
+   "start": 73.86,
+   "end": 76.452,
+   "tempo": 1.156,
+   "dur": 2.592,
+   "text": "Gear một hai ba, mười lăm nghìn một Gear!"
+  },
+  {
+   "id": "card-cap-3",
+   "start": 76.66,
+   "end": 79.24,
+   "tempo": 1.033,
+   "dur": 2.58,
+   "text": "Full Gear — một trăm nghìn, hàng hot!"
+  },
+  {
+   "id": "card-cap-4",
+   "start": 79.46,
+   "end": 81.192,
+   "tempo": 1,
+   "dur": 1.732,
+   "text": "Tộc Cá — năm mươi nghìn!"
+  },
+  {
+   "id": "card-cap-5",
+   "start": 82.26,
+   "end": 84.843,
+   "tempo": 1.074,
+   "dur": 2.583,
+   "text": "Người Máy — hai trăm nghìn, hàng khủng!"
+  },
+  {
+   "id": "card-cap-6",
+   "start": 85.06,
+   "end": 87.346,
+   "tempo": 1,
+   "dur": 2.286,
+   "text": "Lv một đến Max — chín mươi nghìn!"
+  },
+  {
+   "id": "card-cap-7",
+   "start": 87.86,
+   "end": 90.438,
+   "tempo": 1.059,
+   "dur": 2.578,
+   "text": "Lv bảy trăm đến Max — năm mươi nghìn!"
+  },
+  {
+   "id": "card-cap-8",
+   "start": 90.66,
+   "end": 93.245,
+   "tempo": 1.245,
+   "dur": 2.585,
+   "text": "Lv một nghìn năm trăm đến Max — ba mươi nghìn!"
+  },
+  {
+   "id": "card-cap-9",
+   "start": 93.35,
+   "end": 96.342,
+   "tempo": 1.317,
+   "dur": 2.992,
+   "text": "Lv một nghìn tám trăm đến ba nghìn — bảy mươi lăm nghìn!"
+  },
+  {
+   "id": "combo-1",
+   "start": 96.5,
+   "end": 100.789,
+   "tempo": 1.291,
+   "dur": 4.289,
+   "text": "Combo Lv Max, Sougutar, CDK, Gạt Cần, Tộc V4!"
+  },
+  {
+   "id": "combo-2",
+   "start": 100.95,
+   "end": 103.387,
+   "tempo": 1.264,
+   "dur": 2.437,
+   "text": "Trọn gói chỉ hai trăm năm mươi nghìn — quá hời!"
+  },
+  {
+   "id": "combo-3",
+   "start": 103.55,
+   "end": 104.436,
+   "tempo": 1.218,
+   "dur": 0.886,
+   "text": "Inbox ngay nhé!"
+  },
+  {
+   "id": "advice-1",
+   "start": 104.9,
+   "end": 111.889,
+   "tempo": 1.232,
+   "dur": 6.989,
+   "text": "Người mới hay ngân sách hạn chế? Chọn Lấy Good hai mươi nghìn, Beli mười triệu năm nghìn, hoặc Combo hai trăm năm mươi nghìn!"
+  },
+  {
+   "id": "cta-1",
+   "start": 112.45,
+   "end": 116.491,
+   "tempo": 1.088,
+   "dur": 4.041,
+   "text": "Còn chần chờ gì nữa? Inbox ngay cho Tờ Nhân Gear 5 Shop!"
+  },
+  {
+   "id": "cta-2",
+   "start": 116.7,
+   "end": 119.735,
+   "tempo": 1.172,
+   "dur": 3.035,
+   "text": "Cày nhanh, uy tín, bảo mật — inbox ngay nhé!"
+  }
+ ]
+}

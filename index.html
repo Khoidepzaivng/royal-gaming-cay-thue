@@ -1,0 +1,1683 @@
+<!doctype html>
+<html lang="vi" data-composition-variables='[{"id":"channelName","type":"string","label":"Tên kênh","default":"ROYAL GAMING"},{"id":"shopName","type":"string","label":"Tên shop","default":"Tờ Nhân Gear 5 Shop"},{"id":"ctaText","type":"string","label":"Nút kêu gọi","default":"INBOX NGAY"},{"id":"logo","type":"string","label":"Logo (đường dẫn ảnh)","default":"assets/logo.jpg"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Royal Gaming — Cày thuê Blox Fruits (Tờ Nhân Gear 5 Shop)</title>
+    <style>
+/* Baloo 2 600 vietnamese */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-600-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Baloo 2 600 latin-ext */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Baloo 2 600 latin */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Baloo 2 700 vietnamese */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-700-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Baloo 2 700 latin-ext */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Baloo 2 700 latin */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Baloo 2 800 vietnamese */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-800-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Baloo 2 800 latin-ext */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-800-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Baloo 2 800 latin */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(./assets/fonts/baloo-2-800-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Be Vietnam Pro 500 vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-500-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Be Vietnam Pro 500 latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Be Vietnam Pro 500 latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Be Vietnam Pro 600 vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-600-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Be Vietnam Pro 600 latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Be Vietnam Pro 600 latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Be Vietnam Pro 700 vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-700-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* Be Vietnam Pro 700 latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Be Vietnam Pro 700 latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./assets/fonts/be-vietnam-pro-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+﻿/* ============ Roblox Night Town — 1080×1920 ============ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #020F31; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #020F31;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif; color: #fff; }
+.clip { position: absolute; inset: 0; }
+
+/* ---------- Persistent world ---------- */
+.world { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.sky { position: absolute; inset: 0; background: linear-gradient(180deg, #020F31 0%, #071239 22%, #0F1746 44%, #1B2766 62%, #2B3880 72%, #3D478D 80%, #3D478D 100%); }
+.moon { position: absolute; top: 214px; right: 74px; width: 210px; height: 210px; border-radius: 50%;
+  background: #FFEBAE;
+  box-shadow: inset -20px -24px 0 rgba(214,160,60,.30), inset 16px 18px 0 rgba(255,249,224,.62), 0 0 70px 22px rgba(255,226,150,.36), 0 0 180px 70px rgba(255,226,150,.14); z-index: 1; }
+.star { position: absolute; border-radius: 50%; background: #fff; }
+.bunting { position: absolute; left: 0; top: 0; width: 1080px; height: 520px; z-index: 3; }
+.wire { position: absolute; left: 0; top: 0; width: 1080px; height: 520px; z-index: 4; }
+.lamp { position: absolute; border-radius: 50%; z-index: 4; opacity: .9; background: var(--lc);
+  box-shadow: inset 0 0 0 2px rgba(255,255,255,.5), inset -3px -4px 0 rgba(0,0,0,.14), 0 0 24px 10px color-mix(in srgb, var(--lc) 72%, transparent), 0 0 62px 28px color-mix(in srgb, var(--lc) 34%, transparent); }
+.lamp::after { content: ""; position: absolute; left: 24%; top: 18%; width: 34%; height: 34%; border-radius: 50%; background: rgba(255,255,255,.88); }
+.floor { position: absolute; left: 0; right: 0; top: 1460px; bottom: 0; z-index: 1;
+  background-color: #544B4C;
+  background-image: linear-gradient(180deg, #7A6C68 0%, #5B5152 28%, #40383D 100%);
+  border-top: 5px solid rgba(255,255,255,.10); }
+.floor::before { content: ""; position: absolute; left: -160px; top: -40px; width: 760px; height: 220px; border-radius: 50%;
+  background: rgba(255,210,120,.16); box-shadow: 600px 12px 0 30px rgba(255,143,179,.11); }
+.floor::after { content: ""; position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(90deg, rgba(6,8,14,.15) 0 3px, transparent 3px 132px),
+    repeating-linear-gradient(0deg, rgba(6,8,14,.11) 0 3px, transparent 3px 86px); }
+.skyline { position: absolute; left: 0; right: 0; bottom: 440px; height: 330px; z-index: 2;
+  display: flex; align-items: flex-end; justify-content: space-between; padding: 0 6px; gap: 8px; }
+.bld { position: relative; border-radius: 12px 12px 0 0; background: linear-gradient(180deg, #1A2666 0%, #0D1642 100%);
+  box-shadow: inset 0 6px 0 rgba(255,255,255,.10), inset -5px 0 0 rgba(0,0,0,.18); }
+.win { position: absolute; border-radius: 4px; background: var(--wc, #FFD21F); opacity: .88; box-shadow: 0 0 10px rgba(255,220,120,.35); }
+.vignette { position: absolute; inset: 0; z-index: 5; box-shadow: inset 0 0 240px 70px rgba(2,6,20,.55); }
+
+/* ---------- Persistent brand badge ---------- */
+.badge { position: absolute; top: 42px; left: 42px; z-index: 40; display: flex; align-items: center; gap: 18px;
+  padding: 10px 34px 10px 12px; background: rgba(8,11,24,.84); border: 3px solid rgba(255,255,255,.18);
+  border-radius: 999px; box-shadow: 0 14px 34px rgba(0,0,0,.5); }
+.badge-logo { width: 102px; height: 102px; border-radius: 50%; overflow: hidden; border: 4px solid #FFD21F; background: #000; flex: none; }
+.badge-logo-img { width: 100%; height: 100%; background: #000 url(assets/logo.jpg) center/cover no-repeat; transform-origin: 50% 50%; will-change: transform; }
+.badge-txt { display: flex; flex-direction: column; line-height: 1; }
+.badge-channel { font: 800 40px/1.02 "Baloo 2", sans-serif; color: #FFD21F; letter-spacing: .5px; }
+.badge-shop { font: 600 25px/1.2 "Be Vietnam Pro", sans-serif; color: #fff; margin-top: 6px; }
+
+/* ---------- Scenes ---------- */
+.scene { z-index: 5; overflow: hidden; }
+.stage { position: absolute; inset: 0; }
+
+/* category pill */
+.cat-pill { position: absolute; top: 202px; left: 42px; z-index: 8; display: inline-flex; align-items: center; gap: 14px;
+  padding: 8px 26px 10px; background: rgba(8,11,24,.84); border: 2px solid rgba(255,255,255,.16); border-radius: 999px;
+  font: 700 30px/1.15 "Baloo 2", sans-serif; color: #FFD21F; letter-spacing: .4px; white-space: nowrap; }
+.cat-pill .cat-name { color: #fff; }
+.cat-pill .cat-count { color: #FFD21F; }
+
+/* ---------- White sign card ---------- */
+.card-wrap { position: absolute; left: 0; right: 0; top: 350px; display: flex; justify-content: center; will-change: transform; z-index: 4; }
+.tilt-l .card-wrap { transform: rotate(-2.2deg); }
+.tilt-r .card-wrap { transform: rotate(2.2deg); }
+.card-pop { position: relative; width: 880px; padding: 58px 56px 76px; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: #F5F6F8; color: #101216; border-radius: 56px;
+  box-shadow: 0 30px 64px rgba(0,0,0,.52), inset 0 8px 0 #ffffff, inset 0 -14px 0 rgba(6,8,14,.08); will-change: transform; }
+.icon-tile { width: 240px; height: 240px; border-radius: 58px; display: grid; place-items: center; flex: none;
+  background: var(--tile); color: var(--tile-ink);
+  box-shadow: inset 0 12px 0 rgba(255,255,255,.26), inset 0 -16px 0 rgba(0,0,0,.22), 0 18px 26px rgba(0,0,0,.22); will-change: transform; }
+.icon-tile .ico { width: 162px; height: 162px; display: block; }
+.tone-coral { --tile: #FF7A45; --tile-ink: #ffffff; --acc: #FFD21F; }
+.tone-leaf { --tile: #1FAA4B; --tile-ink: #ffffff; --acc: #FFD21F; }
+.tone-berry { --tile: #D9364F; --tile-ink: #ffffff; --acc: #FFD21F; }
+.tone-lavender { --tile: #7E62F0; --tile-ink: #ffffff; --acc: #FFD21F; }
+.tone-sky { --tile: #2F92DE; --tile-ink: #ffffff; --acc: #FFD21F; }
+.tone-butter { --tile: #FFD21F; --tile-ink: #1A1206; --acc: #FF7A45; }
+.tone-mint { --tile: #2BBE9B; --tile-ink: #063B30; --acc: #FFE066; }
+.tone-pink { --tile: #FF8FB3; --tile-ink: #4A1024; --acc: #FFD21F; }
+.svc-name { font: 800 94px/1.06 "Baloo 2", sans-serif; color: #101216; margin-top: 32px; max-width: 768px; text-wrap: balance; letter-spacing: .3px; }
+.svc-name.n-md { font-size: 78px; }
+.svc-name.n-sm { font-size: 64px; }
+.svc-name.n-xs { font-size: 52px; line-height: 1.12; }
+.svc-desc { font: 600 38px/1.3 "Be Vietnam Pro", sans-serif; color: #3F4459; margin-top: 16px; padding: 8px 28px 10px;
+  background: rgba(6,8,14,.08); border-radius: 999px; }
+.price-tag { margin-top: 36px; display: inline-flex; align-items: center; justify-content: center;
+  padding: 10px 56px 18px; background: #FFD21F; color: #06080E; border: 6px solid #06080E; border-radius: 999px;
+  font: 800 108px/1 "Baloo 2", sans-serif; letter-spacing: .5px; white-space: nowrap;
+  box-shadow: 0 12px 0 #06080E, 0 26px 36px rgba(0,0,0,.28), inset 0 6px 0 rgba(255,255,255,.55); transform-origin: 50% 55%; will-change: transform; }
+.ribbon { position: absolute; top: -28px; right: -14px; padding: 8px 38px 14px; border-radius: 999px; border: 5px solid #06080E;
+  font: 800 52px/1.05 "Baloo 2", sans-serif; color: #fff; letter-spacing: 1.5px; box-shadow: 0 9px 0 #06080E; transform-origin: 50% 50%; z-index: 4; }
+.ribbon-hot { background: #FF7A45; }
+.ribbon-best { background: #D9364F; }
+
+/* ---------- Characters ---------- */
+.ch-slot { position: absolute; z-index: 2; }
+.ch-slot-right { right: 32px; bottom: 366px; }
+.ch-slot-left { left: 24px; bottom: 366px; }
+.ch { position: relative; font-size: 40px; width: 5.6em; height: 10.5em; }
+.ch-figure { position: absolute; left: 0; bottom: .62em; width: 5.6em; height: 9.8em; transform-origin: 50% 88%; will-change: transform; }
+.ch-bounce { position: absolute; inset: 0; }
+.ch-shadow { position: absolute; left: .8em; bottom: .05em; width: 4.0em; height: .62em; border-radius: 50%; background: rgba(0,0,0,.42); }
+.ch-head { position: absolute; left: 1.25em; top: .95em; width: 3.1em; height: 2.9em; border-radius: .55em; background: var(--skin);
+  box-shadow: inset 0 .28em 0 rgba(255,255,255,.24), inset 0 -.34em 0 rgba(0,0,0,.16); z-index: 3; }
+.ch-hair { position: absolute; left: -.08em; top: -.26em; width: 3.26em; height: 1.12em; border-radius: .75em .75em .25em .25em; background: var(--hair); z-index: 1; }
+.ch-eye { position: absolute; top: 1.34em; width: .44em; height: .6em; border-radius: .16em; background: #14161F; z-index: 2; }
+.ch-eye::after { content: ""; position: absolute; left: .09em; top: .09em; width: .15em; height: .17em; border-radius: 50%; background: #fff; opacity: .9; }
+.ch-eye-l { left: .62em; }
+.ch-eye-r { right: .62em; }
+.ch-mouth { position: absolute; left: 1.03em; top: 2.1em; width: 1.04em; height: .44em; border-radius: .12em .12em .6em .6em; background: #4A1F1F; z-index: 2; }
+.ch-torso { position: absolute; left: .85em; top: 3.85em; width: 3.9em; height: 3.1em; border-radius: .5em; background: var(--top);
+  box-shadow: inset 0 .3em 0 rgba(255,255,255,.22), inset 0 -.36em 0 rgba(0,0,0,.2); z-index: 2; }
+.ch-zip { position: absolute; left: 50%; top: .5em; width: .2em; height: 1.5em; margin-left: -.1em; background: rgba(255,255,255,.4); border-radius: .1em; }
+.ch-arm { position: absolute; top: 3.95em; width: 1.05em; height: 2.95em; border-radius: .38em; background: var(--top);
+  box-shadow: inset 0 .22em 0 rgba(255,255,255,.22), inset 0 -.28em 0 rgba(0,0,0,.2); z-index: 1; }
+.ch-arm-l { left: .02em; }
+.ch-arm-r { right: .02em; }
+.ch-hand { position: absolute; left: .02em; bottom: -.05em; width: 1.01em; height: .85em; border-radius: .32em; background: var(--skin);
+  box-shadow: inset 0 -.18em 0 rgba(0,0,0,.16); }
+.ch-arm-wave { transform: rotate(-146deg); transform-origin: 50% 14%; }
+.ch-arm-sword { transform: rotate(-36deg); transform-origin: 50% 14%; }
+.ch-arm-sword .ch-hand::after { content: ""; position: absolute; left: 50%; top: 94%; width: .36em; height: 2.4em; margin-left: -.18em; border-radius: .18em;
+  background: linear-gradient(180deg, #FFD21F 0 .22em, #8A5A2B .22em .72em, #EAF2FF .72em 100%); }
+.ch-leg { position: absolute; top: 6.82em; width: 1.45em; height: 2.8em; border-radius: .32em; background: var(--bottom);
+  box-shadow: inset 0 -.34em 0 rgba(0,0,0,.28), inset .16em 0 0 rgba(255,255,255,.1); }
+.ch-leg-l { left: 1.02em; }
+.ch-leg-r { right: 1.02em; }
+.ch-hat { position: absolute; z-index: 4; }
+.ch-hat-crown { left: .2em; top: -.96em; width: 2.7em; height: 1.42em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 56' preserveAspectRatio='none'%3E%3Cpath d='M2 54 L2 12 L27 32 L50 2 L73 32 L98 12 L98 54 Z' fill='%23FFD21F'/%3E%3C/svg%3E") center/100% 100% no-repeat; }
+.ch-hat-crown::after { content: ""; position: absolute; left: 50%; top: 54%; width: .42em; height: .42em; margin-left: -.21em; border-radius: 50%; background: #D9364F; }
+.ch-hat-cap { left: .05em; top: -.78em; width: 3.0em; height: 1.0em; background: var(--hc); border-radius: 1.5em 1.5em .2em .2em;
+  box-shadow: inset 0 -.2em 0 rgba(0,0,0,.2); }
+.ch-hat-cap::after { content: ""; position: absolute; right: -.85em; bottom: 0; width: 1.5em; height: .34em; background: var(--hc); border-radius: .3em; box-shadow: inset 0 -.1em 0 rgba(0,0,0,.2); }
+.ch-hat-straw { left: .05em; top: -.9em; width: 3.0em; height: 1.5em; }
+.ch-hat-straw::before { content: ""; position: absolute; left: 0; top: 0; width: 0; height: 0; border-left: 1.5em solid transparent; border-right: 1.5em solid transparent; border-bottom: 1.1em solid var(--hc); }
+.ch-hat-straw::after { content: ""; position: absolute; left: -.45em; bottom: 0; width: 3.9em; height: .42em; background: var(--hc); border-radius: .3em; box-shadow: inset 0 -.16em 0 rgba(0,0,0,.25); }
+.ch-hat-bow { left: .5em; top: -.62em; width: 2.1em; height: .9em; }
+.ch-hat-bow::before, .ch-hat-bow::after { content: ""; position: absolute; top: 0; width: 1.0em; height: .9em; background: var(--hc); border-radius: .5em; box-shadow: inset 0 -.15em 0 rgba(0,0,0,.18); }
+.ch-hat-bow::before { left: 0; transform: rotate(18deg); }
+.ch-hat-bow::after { right: 0; transform: rotate(-18deg); }
+
+/* ---------- Balloons ---------- */
+.balloon-slot { position: absolute; z-index: 3; }
+.balloon { position: relative; border-radius: 50% 50% 46% 46%; --bc: #FF8FB3; background: var(--bc);
+  box-shadow: inset -10px -14px 0 rgba(0,0,0,.16), inset 9px 11px 0 rgba(255,255,255,.20); }
+.balloon::before { content: ""; position: absolute; left: 20%; top: 13%; width: 24%; height: 30%; border-radius: 50%; background: rgba(255,255,255,.72); transform: rotate(-24deg); }
+.balloon::after { content: ""; position: absolute; left: 50%; top: 100%; width: 4px; height: 62px; margin-left: -2px; background: rgba(255,255,255,.55); border-radius: 2px; }
+
+/* ---------- Black billboard ---------- */
+.bill-wrap { position: absolute; left: 75px; top: 338px; width: 930px; display: flex; justify-content: center; z-index: 4; }
+.bill-pop { width: 100%; padding: 42px 44px 50px; text-align: center; color: #F5F6F8; background: #101216; border-radius: 48px;
+  border: 3px solid rgba(255,255,255,.12); box-shadow: 0 34px 74px rgba(0,0,0,.62), inset 0 6px 0 rgba(255,255,255,.08); will-change: transform; }
+.bill-kicker { display: inline-block; padding: 6px 30px 10px; border: 3px solid #FFD21F; border-radius: 999px; color: #FFD21F;
+  font: 700 32px/1.15 "Baloo 2", sans-serif; letter-spacing: 2px; }
+.bill-no { font: 800 176px/.92 "Baloo 2", sans-serif; color: #FFD21F; margin-top: 8px; letter-spacing: 2px;
+  text-shadow: .07em .07em 0 #B23A1A; line-height: .95; }
+.bill-title { margin-top: 10px; font-family: "Baloo 2", sans-serif; font-weight: 800; text-transform: uppercase; }
+.bill-title .bill-line { display: block; font-size: 126px; line-height: 1.0; letter-spacing: .5px; text-shadow: 0 8px 0 rgba(0,0,0,.5); }
+.bill-title .hl, .hl { color: #FFD21F; }
+.bill-sub { margin-top: 24px; font: 600 35px/1.35 "Be Vietnam Pro", sans-serif; color: #C9D0EE; }
+.bill-chips { display: flex; justify-content: center; gap: 16px; margin-top: 30px; }
+.chip-ico { width: 96px; height: 96px; border-radius: 26px; display: grid; place-items: center; background: var(--tile); color: var(--tile-ink);
+  box-shadow: inset 0 6px 0 rgba(255,255,255,.25), inset 0 -8px 0 rgba(0,0,0,.2), 0 10px 16px rgba(0,0,0,.3); }
+.chip-ico .ico { width: 62px; height: 62px; }
+
+/* ---------- Intro ---------- */
+.intro-a, .intro-b { position: absolute; inset: 0; }
+.intro-b { opacity: 0; }
+.intro-logo { position: absolute; top: 262px; left: 370px; width: 340px; height: 340px; z-index: 6; }
+.intro-logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; background: #000;
+  border: 8px solid #FFD21F; box-shadow: 0 0 0 6px #06080E, 0 0 70px 16px rgba(255,210,31,.45), 0 26px 44px rgba(0,0,0,.5); }
+.intro-bill { position: absolute; top: 508px; left: 75px; width: 930px; z-index: 4; padding: 128px 44px 54px; text-align: center; color: #F5F6F8;
+  background: #101216; border-radius: 52px; border: 3px solid rgba(255,255,255,.12);
+  box-shadow: 0 34px 74px rgba(0,0,0,.62), inset 0 6px 0 rgba(255,255,255,.08); }
+.intro-bill .bill-kicker { font-size: 27px; letter-spacing: 1.5px; padding: 6px 24px 9px; }
+.intro-bill .bill-title { margin-top: 22px; }
+.intro-bill .bill-line { display: block; font-size: 136px; line-height: 1.0; letter-spacing: 1px; text-shadow: 0 9px 0 rgba(0,0,0,.55); }
+.intro-bill .bill-line.hl { color: #FFD21F; }
+.intro-bill .bill-sub { margin-top: 22px; font: 700 38px/1.3 "Be Vietnam Pro", sans-serif; color: #E7EAFF; }
+.intro-a .ch-slot.right { right: 36px; bottom: 336px; }
+.intro-a .ch-slot.left { left: 24px; bottom: 336px; }
+.intro-a .balloon-slot.b1 { left: 78px; top: 268px; z-index: 5; }
+.intro-a .balloon-slot.b2 { right: 70px; top: 318px; z-index: 5; }
+.intro-b .ch-slot.right { right: 36px; bottom: 336px; }
+.intro-b .ch-slot.left { left: 24px; bottom: 336px; }
+.intro-b .balloon-slot.b1 { left: 78px; top: 300px; z-index: 5; }
+.intro-b .balloon-slot.b2 { right: 70px; top: 340px; z-index: 5; }
+.intro-b-bill { position: absolute; top: 452px; left: 75px; width: 930px; z-index: 4; padding: 44px 44px 54px; text-align: center; color: #F5F6F8;
+  background: #101216; border-radius: 52px; border: 3px solid rgba(255,255,255,.12);
+  box-shadow: 0 34px 74px rgba(0,0,0,.62), inset 0 6px 0 rgba(255,255,255,.08); }
+.intro-big { margin-top: 12px; font: 800 196px/1 "Baloo 2", sans-serif; color: #FFD21F; letter-spacing: 1px;
+  text-shadow: .06em .06em 0 #B23A1A, 0 18px 30px rgba(0,0,0,.45); transform-origin: 50% 55%; will-change: transform; }
+.intro-b-sub { margin-top: 10px; font: 700 40px/1.3 "Be Vietnam Pro", sans-serif; color: #E7EAFF; }
+.intro-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 30px; }
+.chip { padding: 8px 34px 12px; border-radius: 999px; background: #FFD21F; color: #06080E; border: 4px solid #06080E;
+  font: 800 42px/1.1 "Baloo 2", sans-serif; letter-spacing: .5px; box-shadow: 0 7px 0 #06080E; }
+.chip.chip-hot { background: #FF7A45; color: #fff; }
+
+/* ---------- Combo ---------- */
+.combo-wrap { position: absolute; left: 70px; top: 300px; width: 940px; display: flex; justify-content: center; z-index: 4; }
+.combo-pop { position: relative; width: 100%; padding: 78px 54px 92px; text-align: center; color: #F5F6F8; background: #101216;
+  border-radius: 56px; border: 3px solid rgba(255,255,255,.14);
+  box-shadow: 0 36px 80px rgba(0,0,0,.65), inset 0 8px 0 rgba(255,255,255,.09); will-change: transform; }
+.combo-tag { position: absolute; top: -34px; left: -16px; padding: 10px 42px 16px; background: #FF7A45; color: #fff; border: 5px solid #06080E;
+  border-radius: 999px; font: 800 56px/1 "Baloo 2", sans-serif; letter-spacing: 2px; box-shadow: 0 10px 0 #06080E; transform-origin: 50% 50%; }
+.combo-title { font: 800 82px/1.04 "Baloo 2", sans-serif; color: #FFD21F; letter-spacing: 1px; text-shadow: 0 8px 0 rgba(0,0,0,.5); }
+.combo-list { list-style: none; margin: 30px auto 0; width: 760px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.combo-row { display: flex; align-items: center; gap: 24px; padding: 10px 26px 12px 16px; background: rgba(255,255,255,.07); border-radius: 24px;
+  font: 700 48px/1.2 "Be Vietnam Pro", sans-serif; color: #fff; }
+.tick { width: 62px; height: 62px; flex: none; border-radius: 18px; background: #1FAA4B; color: #fff; display: grid; place-items: center;
+  box-shadow: inset 0 6px 0 rgba(255,255,255,.25), inset 0 -7px 0 rgba(0,0,0,.2); }
+.tick .ico { width: 40px; height: 40px; }
+.combo-price { margin-top: 34px; font-size: 150px; padding: 10px 64px 24px; }
+.combo-ribbon { position: absolute; left: 50%; bottom: -36px; margin-left: -290px; width: 580px; padding: 10px 20px 16px; background: #D9364F; color: #fff;
+  border: 5px solid #06080E; border-radius: 999px; font: 800 50px/1.05 "Baloo 2", sans-serif; letter-spacing: 1.5px; box-shadow: 0 10px 0 #06080E; }
+.combo-ch-left { left: 4px; bottom: 282px; z-index: 6; }
+.combo-ch-right { right: 8px; bottom: 282px; z-index: 6; }
+.combo-ch-left .ch, .combo-ch-right .ch { font-size: 33px; }
+.combo-b1 { left: 2px; top: 420px; z-index: 5; }
+.combo-b2 { right: 2px; top: 328px; z-index: 5; }
+
+/* ---------- Advice ---------- */
+.adv-head { position: absolute; left: 75px; top: 226px; width: 930px; z-index: 4; padding: 30px 40px 38px; text-align: center; color: #F5F6F8; background: #101216;
+  border-radius: 44px; border: 3px solid rgba(255,255,255,.12); box-shadow: 0 30px 64px rgba(0,0,0,.58), inset 0 6px 0 rgba(255,255,255,.08); }
+.adv-head .bill-kicker { font-size: 30px; }
+.adv-title { margin-top: 12px; font-family: "Baloo 2", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1.02; }
+.adv-title span { display: block; font-size: 72px; letter-spacing: .5px; text-shadow: 0 6px 0 rgba(0,0,0,.5); }
+.adv-title span.hl { color: #FFD21F; }
+.adv-list { position: absolute; left: 42px; top: 604px; width: 862px; display: flex; flex-direction: column; gap: 22px; z-index: 4; }
+.adv-item { display: flex; align-items: center; gap: 26px; padding: 22px 30px 24px 22px; background: #F5F6F8; color: #101216; border-radius: 40px;
+  box-shadow: 0 24px 50px rgba(0,0,0,.5), inset 0 6px 0 #fff, inset 0 -10px 0 rgba(6,8,14,.08); will-change: transform; }
+.adv-item .icon-tile { width: 122px; height: 122px; border-radius: 32px; box-shadow: inset 0 8px 0 rgba(255,255,255,.26), inset 0 -10px 0 rgba(0,0,0,.22), 0 10px 16px rgba(0,0,0,.2); }
+.adv-item .icon-tile .ico { width: 82px; height: 82px; }
+.adv-info { flex: 1; min-width: 0; text-align: left; }
+.adv-name { font: 800 56px/1.08 "Baloo 2", sans-serif; color: #101216; }
+.adv-note { font: 600 27px/1.28 "Be Vietnam Pro", sans-serif; color: #4A4F66; margin-top: 4px; }
+.adv-item .price-tag { margin-top: 0; font-size: 58px; padding: 8px 30px 13px; border-width: 5px; box-shadow: 0 8px 0 #06080E, 0 14px 20px rgba(0,0,0,.22), inset 0 4px 0 rgba(255,255,255,.55); flex: none; }
+.adv-ch { right: 22px; bottom: 322px; }
+.adv-ch .ch { font-size: 36px; }
+
+/* ---------- CTA ---------- */
+.cta-logo { position: absolute; top: 244px; left: 380px; width: 320px; height: 320px; z-index: 6; transform-origin: 50% 50%; }
+.cta-logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; background: #000;
+  border: 8px solid #FFD21F; box-shadow: 0 0 0 6px #06080E, 0 0 74px 18px rgba(255,210,31,.5), 0 26px 44px rgba(0,0,0,.5); }
+.cta-channel { position: absolute; top: 594px; left: 30px; right: 30px; text-align: center; font: 800 82px/1.02 "Baloo 2", sans-serif; color: #FFD21F;
+  letter-spacing: 1.5px; text-shadow: 0 6px 0 #06080E, 0 0 34px rgba(255,210,31,.4); }
+.cta-shop { position: absolute; top: 692px; left: 30px; right: 30px; text-align: center; font: 800 58px/1.08 "Baloo 2", sans-serif; color: #fff;
+  text-shadow: 0 5px 0 #06080E, 0 12px 22px rgba(0,0,0,.5); }
+.cta-btn-wrap { position: absolute; top: 806px; left: 0; right: 0; display: flex; justify-content: center; z-index: 5; }
+.cta-btn { display: inline-block; padding: 14px 68px 26px; background: #FFD21F; color: #06080E; border: 7px solid #06080E; border-radius: 999px;
+  font: 800 108px/1 "Baloo 2", sans-serif; letter-spacing: 1.5px; box-shadow: 0 14px 0 #06080E, 0 0 0 16px rgba(255,210,31,.2), 0 30px 44px rgba(0,0,0,.4), inset 0 8px 0 rgba(255,255,255,.55); will-change: transform; }
+.cta-sub { position: absolute; top: 1032px; left: 30px; right: 30px; text-align: center; font: 700 38px/1.3 "Be Vietnam Pro", sans-serif; color: #E8ECFF;
+  text-shadow: 0 4px 0 rgba(0,0,0,.55); }
+.cta-chars { position: absolute; left: 0; right: 0; bottom: 292px; display: flex; justify-content: center; align-items: flex-end; z-index: 2; }
+.cta-chars .ch { font-size: 33px; margin: 0 -12px; }
+.cta-chars .ch-figure { transform-origin: 50% 88%; }
+.cta-b1 { left: 34px; top: 674px; z-index: 1; }
+.cta-b2 { left: 118px; top: 528px; z-index: 1; }
+.cta-b3 { right: 30px; top: 640px; z-index: 1; }
+.cta-b4 { right: 104px; top: 500px; z-index: 1; }
+
+/* ---------- Confetti ---------- */
+.confetti-field { position: absolute; left: 50%; top: 58%; width: 0; height: 0; z-index: 3; }
+.particle { position: absolute; left: 0; top: 0; border-radius: 3px; opacity: 0; will-change: transform, opacity; }
+
+/* ---------- Yellow captions with black outline ---------- */
+.caps { position: absolute; left: 0; right: 0; bottom: 190px; height: 10px; z-index: 30; pointer-events: none; }
+.cap { position: absolute; left: 54px; right: 54px; bottom: 0; opacity: 0; display: flex; justify-content: center; }
+.cap-text { position: relative; display: inline-block; max-width: 972px; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 800;
+  font-size: 70px; line-height: 1.16; letter-spacing: .3px; color: #FFD21F; text-wrap: balance; transform-origin: 50% 60%; will-change: transform; }
+.cap-outline { position: absolute; left: 0; top: 0; width: 100%; text-align: center; }
+.cap-outline::before { content: attr(data-text); display: block; color: #06080E; -webkit-text-stroke: 16px #06080E;
+  text-shadow: 0 8px 0 #06080E, 0 14px 22px rgba(0,0,0,.45); text-align: center; text-wrap: balance; line-height: 1.16; }
+.cap-in { position: relative; display: inline-block; }
+
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="120" data-width="1080" data-height="1920">
+
+<div class="world" aria-hidden="true">
+  <div class="sky"></div>
+  <div class="moon"></div>
+  <div class="stars"><i class="star sw-a" style="left:465px;top:396px;width:5.397px;height:5.397px;opacity:0.985"></i><i class="star sw-b" style="left:757px;top:415px;width:6.909px;height:6.909px;opacity:0.559"></i><i class="star sw-c" style="left:327px;top:540px;width:5.629px;height:5.629px;opacity:0.793"></i><i class="star sw-a" style="left:323px;top:1029px;width:3.412px;height:3.412px;opacity:0.638"></i><i class="star sw-b" style="left:974px;top:1029px;width:6.697px;height:6.697px;opacity:0.5"></i><i class="star sw-c" style="left:78px;top:36px;width:3.572px;height:3.572px;opacity:0.657"></i><i class="star sw-a" style="left:799px;top:202px;width:5.893px;height:5.893px;opacity:0.828"></i><i class="star sw-b" style="left:866px;top:131px;width:5.274px;height:5.274px;opacity:0.711"></i><i class="star sw-c" style="left:584px;top:600px;width:4.71px;height:4.71px;opacity:0.746"></i><i class="star sw-a" style="left:385px;top:150px;width:5.276px;height:5.276px;opacity:0.861"></i><i class="star sw-b" style="left:537px;top:423px;width:3.948px;height:3.948px;opacity:0.753"></i><i class="star sw-c" style="left:410px;top:993px;width:5.053px;height:5.053px;opacity:0.746"></i><i class="star sw-a" style="left:312px;top:1157px;width:4.392px;height:4.392px;opacity:0.546"></i><i class="star sw-b" style="left:199px;top:405px;width:2.781px;height:2.781px;opacity:0.754"></i><i class="star sw-c" style="left:649px;top:818px;width:4.256px;height:4.256px;opacity:0.834"></i><i class="star sw-a" style="left:25px;top:717px;width:6.767px;height:6.767px;opacity:0.863"></i><i class="star sw-b" style="left:448px;top:805px;width:6.456px;height:6.456px;opacity:0.936"></i><i class="star sw-c" style="left:363px;top:595px;width:2.728px;height:2.728px;opacity:0.67"></i><i class="star sw-a" style="left:19px;top:624px;width:2.911px;height:2.911px;opacity:0.73"></i><i class="star sw-b" style="left:335px;top:855px;width:6.492px;height:6.492px;opacity:0.686"></i><i class="star sw-c" style="left:613px;top:854px;width:6.208px;height:6.208px;opacity:0.742"></i><i class="star sw-a" style="left:33px;top:872px;width:6.162px;height:6.162px;opacity:0.659"></i><i class="star sw-b" style="left:432px;top:454px;width:6.315px;height:6.315px;opacity:0.998"></i><i class="star sw-c" style="left:953px;top:801px;width:2.731px;height:2.731px;opacity:0.536"></i><i class="star sw-a" style="left:1029px;top:925px;width:6.706px;height:6.706px;opacity:0.857"></i><i class="star sw-b" style="left:908px;top:427px;width:6.499px;height:6.499px;opacity:0.666"></i><i class="star sw-c" style="left:794px;top:405px;width:4.293px;height:4.293px;opacity:0.989"></i><i class="star sw-a" style="left:574px;top:307px;width:4.793px;height:4.793px;opacity:0.918"></i><i class="star sw-b" style="left:243px;top:404px;width:2.661px;height:2.661px;opacity:0.939"></i><i class="star sw-c" style="left:672px;top:210px;width:4.403px;height:4.403px;opacity:0.928"></i><i class="star sw-a" style="left:379px;top:329px;width:4.735px;height:4.735px;opacity:0.887"></i><i class="star sw-b" style="left:449px;top:641px;width:3.452px;height:3.452px;opacity:0.954"></i><i class="star sw-c" style="left:221px;top:127px;width:2.661px;height:2.661px;opacity:0.982"></i><i class="star sw-a" style="left:265px;top:320px;width:4.933px;height:4.933px;opacity:0.65"></i><i class="star sw-b" style="left:674px;top:781px;width:4.165px;height:4.165px;opacity:0.555"></i><i class="star sw-c" style="left:665px;top:1177px;width:4.449px;height:4.449px;opacity:0.792"></i><i class="star sw-a" style="left:649px;top:323px;width:2.534px;height:2.534px;opacity:0.987"></i><i class="star sw-b" style="left:791px;top:1113px;width:2.847px;height:2.847px;opacity:0.57"></i><i class="star sw-c" style="left:280px;top:237px;width:3.802px;height:3.802px;opacity:0.674"></i><i class="star sw-a" style="left:389px;top:1240px;width:6.94px;height:6.94px;opacity:0.596"></i><i class="star sw-b" style="left:1062px;top:216px;width:6.961px;height:6.961px;opacity:0.549"></i><i class="star sw-c" style="left:901px;top:561px;width:4.413px;height:4.413px;opacity:0.717"></i><i class="star sw-a" style="left:493px;top:94px;width:3.556px;height:3.556px;opacity:0.728"></i><i class="star sw-b" style="left:104px;top:201px;width:3.501px;height:3.501px;opacity:0.922"></i><i class="star sw-c" style="left:50px;top:253px;width:4.362px;height:4.362px;opacity:0.707"></i><i class="star sw-a" style="left:578px;top:1044px;width:3.086px;height:3.086px;opacity:0.901"></i><i class="star sw-b" style="left:23px;top:348px;width:6.937px;height:6.937px;opacity:0.628"></i><i class="star sw-c" style="left:873px;top:78px;width:3.074px;height:3.074px;opacity:0.711"></i><i class="star sw-a" style="left:172px;top:632px;width:5.393px;height:5.393px;opacity:0.609"></i><i class="star sw-b" style="left:1003px;top:736px;width:5.064px;height:5.064px;opacity:0.826"></i><i class="star sw-c" style="left:662px;top:342px;width:2.889px;height:2.889px;opacity:0.984"></i><i class="star sw-a" style="left:826px;top:584px;width:4.911px;height:4.911px;opacity:0.624"></i><i class="star sw-b" style="left:268px;top:733px;width:3.258px;height:3.258px;opacity:0.533"></i><i class="star sw-c" style="left:528px;top:603px;width:3.78px;height:3.78px;opacity:0.687"></i><i class="star sw-a" style="left:115px;top:789px;width:3.056px;height:3.056px;opacity:0.581"></i><i class="star sw-b" style="left:1062px;top:359px;width:4.931px;height:4.931px;opacity:0.873"></i><i class="star sw-c" style="left:313px;top:258px;width:3.045px;height:3.045px;opacity:0.949"></i><i class="star sw-a" style="left:247px;top:205px;width:5.733px;height:5.733px;opacity:0.707"></i><i class="star sw-b" style="left:547px;top:484px;width:6.719px;height:6.719px;opacity:0.599"></i><i class="star sw-c" style="left:937px;top:795px;width:6.266px;height:6.266px;opacity:0.857"></i><i class="star sw-a" style="left:552px;top:145px;width:5.274px;height:5.274px;opacity:0.508"></i><i class="star sw-b" style="left:147px;top:94px;width:6.972px;height:6.972px;opacity:0.954"></i><i class="star sw-c" style="left:512px;top:706px;width:6.294px;height:6.294px;opacity:0.619"></i><i class="star sw-a" style="left:645px;top:983px;width:5.645px;height:5.645px;opacity:0.821"></i><i class="star sw-b" style="left:175px;top:575px;width:4.922px;height:4.922px;opacity:0.872"></i><i class="star sw-c" style="left:630px;top:142px;width:3.979px;height:3.979px;opacity:0.799"></i><i class="star sw-a" style="left:315px;top:825px;width:5.068px;height:5.068px;opacity:0.937"></i><i class="star sw-b" style="left:505px;top:762px;width:3.101px;height:3.101px;opacity:0.588"></i><i class="star sw-c" style="left:527px;top:264px;width:4.755px;height:4.755px;opacity:0.532"></i><i class="star sw-a" style="left:816px;top:395px;width:4.279px;height:4.279px;opacity:0.648"></i><i class="star sw-b" style="left:199px;top:756px;width:5.021px;height:5.021px;opacity:0.899"></i><i class="star sw-c" style="left:335px;top:412px;width:4.889px;height:4.889px;opacity:0.539"></i><i class="star sw-a" style="left:674px;top:502px;width:3.814px;height:3.814px;opacity:0.702"></i><i class="star sw-b" style="left:132px;top:98px;width:6.279px;height:6.279px;opacity:0.555"></i><i class="star sw-c" style="left:980px;top:912px;width:5.898px;height:5.898px;opacity:0.624"></i><i class="star sw-a" style="left:797px;top:474px;width:3.86px;height:3.86px;opacity:0.604"></i><i class="star sw-b" style="left:914px;top:807px;width:2.682px;height:2.682px;opacity:0.859"></i><i class="star sw-c" style="left:1077px;top:29px;width:4.476px;height:4.476px;opacity:0.549"></i><i class="star sw-a" style="left:1021px;top:500px;width:5.838px;height:5.838px;opacity:0.825"></i><i class="star sw-b" style="left:560px;top:1113px;width:6.65px;height:6.65px;opacity:0.641"></i><i class="star sw-c" style="left:334px;top:869px;width:5.633px;height:5.633px;opacity:0.848"></i><i class="star sw-a" style="left:233px;top:142px;width:5.23px;height:5.23px;opacity:0.554"></i><i class="star sw-b" style="left:1014px;top:1138px;width:5.854px;height:5.854px;opacity:0.984"></i><i class="star sw-c" style="left:541px;top:429px;width:5.615px;height:5.615px;opacity:0.589"></i><i class="star sw-a" style="left:860px;top:593px;width:6.916px;height:6.916px;opacity:0.865"></i><i class="star sw-b" style="left:763px;top:990px;width:6.99px;height:6.99px;opacity:0.651"></i><i class="star sw-c" style="left:285px;top:662px;width:4.074px;height:4.074px;opacity:0.65"></i><i class="star sw-a" style="left:529px;top:638px;width:3.615px;height:3.615px;opacity:0.951"></i><i class="star sw-b" style="left:59px;top:21px;width:6.814px;height:6.814px;opacity:0.637"></i><i class="star sw-c" style="left:31px;top:232px;width:6.845px;height:6.845px;opacity:0.724"></i><i class="star sw-a" style="left:78px;top:264px;width:5.362px;height:5.362px;opacity:0.605"></i><i class="star sw-b" style="left:1002px;top:356px;width:3.857px;height:3.857px;opacity:0.948"></i><i class="star sw-c" style="left:1049px;top:1152px;width:4.367px;height:4.367px;opacity:0.552"></i><i class="star sw-a" style="left:203px;top:389px;width:6.976px;height:6.976px;opacity:0.965"></i><i class="star sw-b" style="left:839px;top:777px;width:3.466px;height:3.466px;opacity:0.95"></i></div>
+  <div class="floor"></div>
+  <div class="skyline"><div class="bld" style="width:96px;height:176px"><i class="win" style="left:19.0px;top:60px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:49.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:49.0px;top:106px;width:19px;height:28px;--wc:#FFD21F"></i></div><div class="bld" style="width:122px;height:256px"><i class="win" style="left:17.0px;top:14px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:17.0px;top:152px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:47.0px;top:14px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:47.0px;top:60px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:47.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:47.0px;top:152px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:47.0px;top:198px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:77.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:77.0px;top:152px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:84px;height:140px"><i class="win" style="left:13.0px;top:14px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:43.0px;top:14px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:43.0px;top:60px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:136px;height:304px"><i class="win" style="left:24.0px;top:106px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:54.0px;top:14px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:54.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:84.0px;top:14px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:92px;height:196px"><i class="win" style="left:17.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:17.0px;top:106px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:118px;height:232px"><i class="win" style="left:15.0px;top:152px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:45.0px;top:14px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:45.0px;top:60px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:45.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:75.0px;top:106px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:75.0px;top:152px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:88px;height:150px"><i class="win" style="left:15.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:45.0px;top:14px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:45.0px;top:60px;width:19px;height:28px;--wc:#6FE0C2"></i></div><div class="bld" style="width:142px;height:286px"><i class="win" style="left:12.0px;top:14px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:12.0px;top:60px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:42.0px;top:152px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:42.0px;top:198px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:72.0px;top:60px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:102.0px;top:14px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:102.0px;top:60px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:102.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:102.0px;top:152px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:102.0px;top:198px;width:19px;height:28px;--wc:#FF8FB3"></i></div><div class="bld" style="width:90px;height:168px"><i class="win" style="left:16.0px;top:60px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:16.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:46.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:46.0px;top:106px;width:19px;height:28px;--wc:#7CC6F2"></i></div><div class="bld" style="width:112px;height:224px"><i class="win" style="left:12.0px;top:14px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:12.0px;top:60px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:12.0px;top:106px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:12.0px;top:152px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:42.0px;top:14px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:42.0px;top:106px;width:19px;height:28px;--wc:#7CC6F2"></i><i class="win" style="left:42.0px;top:152px;width:19px;height:28px;--wc:#FF8FB3"></i><i class="win" style="left:72.0px;top:14px;width:19px;height:28px;--wc:#FFE9A6"></i><i class="win" style="left:72.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:72.0px;top:106px;width:19px;height:28px;--wc:#6FE0C2"></i><i class="win" style="left:72.0px;top:152px;width:19px;height:28px;--wc:#6FE0C2"></i></div><div class="bld" style="width:84px;height:132px"><i class="win" style="left:43.0px;top:14px;width:19px;height:28px;--wc:#FFD21F"></i><i class="win" style="left:43.0px;top:60px;width:19px;height:28px;--wc:#FFD21F"></i></div></div>
+  <svg class="bunting" viewBox="0 0 1080 520" aria-hidden="true" data-layout-allow-overflow><path d="M -40 92 Q 250 314 540 152" fill="none" stroke="#0A1138" stroke-width="5" stroke-linecap="round"/><path d="M 540 152 Q 830 301 1120 82" fill="none" stroke="#0A1138" stroke-width="5" stroke-linecap="round"/><path d="M -40 296 Q 250 482 540 356" fill="none" stroke="#0A1138" stroke-width="5" stroke-linecap="round"/><path d="M 540 356 Q 830 488 1120 316" fill="none" stroke="#0A1138" stroke-width="5" stroke-linecap="round"/><polygon points="-16.8,109.1 50.2,151.8 16.7,213.7" fill="#FF7A45" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="61.1,157.7 128.1,188.4 94.6,256.3" fill="#FFD21F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="139.0,192.4 206.0,211.2 172.5,285.1" fill="#6FE0C2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="216.9,213.3 283.8,220.2 250.3,300.0" fill="#FF8FB3" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="294.7,220.3 361.7,215.3 328.2,301.1" fill="#A98BFF" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="372.6,213.5 439.6,196.6 406.1,288.3" fill="#7CC6F2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="450.5,192.8 517.5,164.0 484.0,261.7" fill="#D9364F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="563.2,163.3 630.2,189.4 596.7,259.6" fill="#FF7A45" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="641.1,192.8 708.1,207.5 674.6,283.3" fill="#FFD21F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="719.0,208.9 786.0,212.2 752.5,293.8" fill="#6FE0C2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="796.9,211.8 863.8,203.7 830.3,291.0" fill="#FF8FB3" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="874.7,201.4 941.7,181.9 908.2,274.9" fill="#A98BFF" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="952.6,177.7 1019.6,146.8 986.1,245.5" fill="#7CC6F2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="1030.5,140.8 1097.5,98.4 1064.0,202.9" fill="#D9364F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="-16.8,310.4 41.8,342.3 12.5,395.1" fill="#FF7A45" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="51.3,346.9 110.0,371.3 80.7,427.9" fill="#FFD21F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="119.5,374.7 178.1,391.8 148.8,452.0" fill="#6FE0C2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="187.6,393.9 246.3,403.6 217.0,467.6" fill="#FF8FB3" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="255.8,404.6 314.4,406.8 285.1,474.5" fill="#A98BFF" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="323.9,406.6 382.6,401.4 353.3,472.8" fill="#7CC6F2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="392.1,400.0 450.7,387.4 421.4,462.5" fill="#D9364F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="460.3,384.8 518.9,364.8 489.6,443.6" fill="#FF7A45" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="563.2,366.1 621.8,387.2 592.5,445.4" fill="#FFD21F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="631.4,390.0 690.0,403.9 660.7,465.8" fill="#6FE0C2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="699.5,405.6 758.1,412.3 728.8,477.7" fill="#FF8FB3" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="767.6,412.8 826.3,412.2 797.0,481.3" fill="#A98BFF" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="835.8,411.6 894.4,403.8 865.1,476.5" fill="#7CC6F2" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="903.9,402.0 962.6,387.0 933.3,463.2" fill="#D9364F" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="972.1,384.0 1030.7,361.8 1001.4,441.6" fill="#FF7A45" stroke="rgba(6,8,14,.55)" stroke-width="3"/><polygon points="1040.3,357.6 1098.9,328.1 1069.6,411.6" fill="#FFD21F" stroke="rgba(6,8,14,.55)" stroke-width="3"/></svg>
+  <div class="lamp-string"><svg class="wire" viewBox="0 0 1080 520" aria-hidden="true" data-layout-allow-overflow><path d="M -30 64 Q 540 324 1110 56" fill="none" stroke="#060B26" stroke-width="5"/></svg><i class="lamp li-0" style="left:29.8px;top:77.8px;width:40px;height:40px;--lc:#FFE9A6"></i><i class="lamp li-1" style="left:96.8px;top:100.2px;width:46px;height:46px;--lc:#FF8FB3"></i><i class="lamp li-2" style="left:163.9px;top:118.6px;width:52px;height:52px;--lc:#6FE0C2"></i><i class="lamp li-0" style="left:239.9px;top:142.1px;width:40px;height:40px;--lc:#FFD21F"></i><i class="lamp li-1" style="left:306.9px;top:152.5px;width:46px;height:46px;--lc:#A98BFF"></i><i class="lamp li-2" style="left:373.9px;top:159.0px;width:52px;height:52px;--lc:#7CC6F2"></i><i class="lamp li-0" style="left:450.0px;top:170.5px;width:40px;height:40px;--lc:#FFE9A6"></i><i class="lamp li-1" style="left:517.0px;top:169.0px;width:46px;height:46px;--lc:#FF8FB3"></i><i class="lamp li-2" style="left:584.0px;top:163.5px;width:52px;height:52px;--lc:#6FE0C2"></i><i class="lamp li-0" style="left:660.1px;top:163.0px;width:40px;height:40px;--lc:#FFD21F"></i><i class="lamp li-1" style="left:727.1px;top:149.6px;width:46px;height:46px;--lc:#A98BFF"></i><i class="lamp li-2" style="left:794.1px;top:132.2px;width:52px;height:52px;--lc:#7CC6F2"></i><i class="lamp li-0" style="left:870.1px;top:119.7px;width:40px;height:40px;--lc:#FFE9A6"></i><i class="lamp li-1" style="left:937.2px;top:94.3px;width:46px;height:46px;--lc:#FF8FB3"></i><i class="lamp li-2" style="left:1004.2px;top:64.9px;width:52px;height:52px;--lc:#6FE0C2"></i></div>
+
+  <div class="vignette"></div>
+</div>
+<div class="badge" id="badge">
+  <div class="badge-logo"><div class="badge-logo-img" role="img" aria-label="Royal Gaming — Cày Thuê"></div></div>
+  <div class="badge-txt"><span class="badge-channel" data-var-text="channelName">ROYAL GAMING</span><span class="badge-shop" data-var-text="shopName">Tờ Nhân Gear 5 Shop</span></div>
+</div>
+<section class="clip scene scene-intro" id="s-intro" data-kind="intro" data-start="0" data-duration="6.5" data-track-index="1">
+  <div class="stage">
+    <div class="intro-a">
+      <div class="balloon-slot b1"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:112px;height:139px" data-fl="float-0"></div></div>
+      <div class="balloon-slot b2"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:96px;height:119px" data-fl="float-1"></div></div>
+      <div class="intro-logo"><img data-var-src="logo" src="assets/logo.jpg" alt="Royal Gaming" /></div>
+      <div class="ch-slot left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+      <div class="ch-slot right"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+      <div class="intro-bill">
+        <div class="bill-kicker">ROYAL GAMING × TỜ NHÂN GEAR 5 SHOP</div>
+        <h1 class="bill-title"><span class="bill-line">CÀY THUÊ</span><span class="bill-line hl">BLOX FRUITS</span></h1>
+        <p class="bill-sub">Bảng giá đầy đủ — 27 dịch vụ + combo</p>
+      </div>
+    </div>
+    <div class="intro-b">
+      <div class="balloon-slot b1"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:104px;height:129px" data-fl="float-2"></div></div>
+      <div class="balloon-slot b2"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:92px;height:114px" data-fl="float-3"></div></div>
+      <div class="ch-slot left"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+      <div class="ch-slot right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+      <div class="intro-b-bill">
+        <div class="bill-kicker">GIÁ CHỈ TỪ</div>
+        <div class="intro-big">5.000₫</div>
+        <div class="intro-b-sub">27 dịch vụ — 4 mục — 1 combo hời</div>
+        <div class="intro-chips"><span class="chip">KIẾM</span><span class="chip">BELI</span><span class="chip">RAID</span><span class="chip">TỘC V4</span><span class="chip chip-hot">COMBO</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.35" data-until="3.2"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Cày thuê Blox Fruits giá rẻ, nhanh gọn!"></span><span class="cap-in">Cày thuê Blox Fruits giá rẻ, nhanh gọn!</span></span></div><div class="cap" data-at="3.45" data-until="5.3"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Tờ Nhân Gear 5 Shop — Royal Gaming!"></span><span class="cap-in">Tờ Nhân Gear 5 Shop — Royal Gaming!</span></span></div><div class="cap" data-at="5.45"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Xem bảng giá ngay nào!"></span><span class="cap-in">Xem bảng giá ngay nào!</span></span></div></div>
+</section>
+<section class="clip scene scene-bill" id="s-bill-kiem" data-kind="bill" data-start="6.5" data-duration="3.5" data-track-index="1">
+  <div class="stage">
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="bill-wrap"><div class="bill-pop">
+      <div class="bill-kicker">MỤC 01 / 04</div>
+      <div class="bill-no">01</div>
+      <h2 class="bill-title"><span class="bill-line">KIẾM &amp;</span><span class="bill-line">VẬT PHẨM</span></h2>
+      <p class="bill-sub">Full Vỏ, CDK, Tam Bảo Kiếm, Yama…</p>
+      <div class="bill-chips"><div class="chip-ico tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L65 24 L58 66 H42 L35 24 Z" fill="currentColor"/><rect x="29" y="63" width="42" height="10" rx="5" fill="var(--acc)"/><rect x="45" y="71" width="10" height="23" rx="4" fill="var(--acc)"/></svg></div><div class="chip-ico tone-leaf"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 L62 30 L57 62 H43 L38 30 Z" fill="currentColor"/><rect x="31" y="59" width="38" height="10" rx="5" fill="var(--acc)"/><rect x="45" y="67" width="10" height="21" rx="4" fill="var(--acc)"/></svg></div><div class="chip-ico tone-berry"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M52 8 C62 24 78 34 74 58 C72 78 58 90 50 90 C40 90 26 80 26 60 C26 46 36 38 38 24 C44 32 46 38 48 44 C52 34 54 20 52 8 Z" fill="currentColor"/><path d="M50 50 C56 58 62 62 60 72 C59 80 54 84 50 84 C44 84 40 79 40 72 C40 65 46 62 48 56 Z" fill="var(--acc)"/></svg></div><div class="chip-ico tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="36" width="52" height="40" rx="12" fill="currentColor"/><rect x="27" y="16" width="10" height="26" rx="5" fill="currentColor"/><rect x="39" y="11" width="10" height="31" rx="5" fill="currentColor"/><rect x="51" y="13" width="10" height="29" rx="5" fill="currentColor"/><rect x="63" y="19" width="10" height="23" rx="5" fill="currentColor"/><rect x="50" y="50" width="28" height="13" rx="6.5" fill="var(--acc)"/></svg></div><div class="chip-ico tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><g transform="rotate(45 50 50)"><rect x="45" y="6" width="10" height="64" rx="5"/></g><g transform="rotate(-45 50 50)"><rect x="45" y="6" width="10" height="64" rx="5"/></g></g><g fill="var(--acc)"><g transform="rotate(45 50 50)"><rect x="35" y="65" width="30" height="9" rx="4.5"/><rect x="45" y="71" width="10" height="20" rx="4"/></g><g transform="rotate(-45 50 50)"><rect x="35" y="65" width="30" height="9" rx="4.5"/><rect x="45" y="71" width="10" height="20" rx="4"/></g></g></svg></div></div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.42"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Mục 1: Kiếm &amp; vật phẩm — 9 lựa chọn!"></span><span class="cap-in">Mục 1: Kiếm &amp; vật phẩm — 9 lựa chọn!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-kiem-1" data-kind="card" data-start="10" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">01/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:98px;height:122px" data-fl="float-0"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      <div class="ribbon ribbon-hot">HOT</div>
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L65 24 L58 66 H42 L35 24 Z" fill="currentColor"/><rect x="29" y="63" width="42" height="10" rx="5" fill="var(--acc)"/><rect x="45" y="71" width="10" height="23" rx="4" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Full Vỏ</h2>
+      
+      <div class="price-tag">150.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Full Vỏ 150.000₫ — HOT nhất mục Kiếm!"></span><span class="cap-in">Full Vỏ 150.000₫ — HOT nhất mục Kiếm!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-kiem-2" data-kind="card" data-start="12.8" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">02/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:98px;height:122px" data-fl="float-1"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-leaf"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 L62 30 L57 62 H43 L38 30 Z" fill="currentColor"/><rect x="31" y="59" width="38" height="10" rx="5" fill="var(--acc)"/><rect x="45" y="67" width="10" height="21" rx="4" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Lấy Good</h2>
+      
+      <div class="price-tag">20.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lấy Good chỉ 20.000₫ — gọn nhẹ!"></span><span class="cap-in">Lấy Good chỉ 20.000₫ — gọn nhẹ!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-kiem-3" data-kind="card" data-start="15.6" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">03/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:98px;height:122px" data-fl="float-2"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-berry"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M52 8 C62 24 78 34 74 58 C72 78 58 90 50 90 C40 90 26 80 26 60 C26 46 36 38 38 24 C44 32 46 38 48 44 C52 34 54 20 52 8 Z" fill="currentColor"/><path d="M50 50 C56 58 62 62 60 72 C59 80 54 84 50 84 C44 84 40 79 40 72 C40 65 46 62 48 56 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name n-md">Huyết Quỷ Thuật</h2>
+      <p class="svc-desc">Chưa gồm tim</p>
+      <div class="price-tag">10.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Huyết Quỷ Thuật 10.000₫ (chưa gồm tim)"></span><span class="cap-in">Huyết Quỷ Thuật 10.000₫ (chưa gồm tim)</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-kiem-4" data-kind="card" data-start="18.4" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">04/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:98px;height:122px" data-fl="float-3"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="36" width="52" height="40" rx="12" fill="currentColor"/><rect x="27" y="16" width="10" height="26" rx="5" fill="currentColor"/><rect x="39" y="11" width="10" height="31" rx="5" fill="currentColor"/><rect x="51" y="13" width="10" height="29" rx="5" fill="currentColor"/><rect x="63" y="19" width="10" height="23" rx="5" fill="currentColor"/><rect x="50" y="50" width="28" height="13" rx="6.5" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Combat V2</h2>
+      
+      <div class="price-tag">30.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Combat V2 30.000₫ — chiến tới nào!"></span><span class="cap-in">Combat V2 30.000₫ — chiến tới nào!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-kiem-5" data-kind="card" data-start="21.2" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">05/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF7A45;left:0px;top:0px;width:98px;height:122px" data-fl="float-4"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      <div class="ribbon ribbon-best">BEST</div>
+      <div class="icon-tile tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><g transform="rotate(45 50 50)"><rect x="45" y="6" width="10" height="64" rx="5"/></g><g transform="rotate(-45 50 50)"><rect x="45" y="6" width="10" height="64" rx="5"/></g></g><g fill="var(--acc)"><g transform="rotate(45 50 50)"><rect x="35" y="65" width="30" height="9" rx="4.5"/><rect x="45" y="71" width="10" height="20" rx="4"/></g><g transform="rotate(-45 50 50)"><rect x="35" y="65" width="30" height="9" rx="4.5"/><rect x="45" y="71" width="10" height="20" rx="4"/></g></g></svg></div>
+      <h2 class="svc-name ">Song Kiếm CDK</h2>
+      
+      <div class="price-tag">30.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Song Kiếm CDK 30.000₫ — BEST bán chạy!"></span><span class="cap-in">Song Kiếm CDK 30.000₫ — BEST bán chạy!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-kiem-6" data-kind="card" data-start="24" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">06/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#7CC6F2;left:0px;top:0px;width:98px;height:122px" data-fl="float-5"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="46" y="34" width="8" height="60" rx="4" fill="var(--acc)"/><path d="M20 12 H32 V34 C32 46 68 46 68 34 V12 H80 V36 C80 54 60 61 50 61 C40 61 20 54 20 36 Z" fill="currentColor"/><rect x="46" y="6" width="8" height="34" rx="4" fill="currentColor"/></svg></div>
+      <h2 class="svc-name n-md">Tam Bảo Kiếm Full</h2>
+      
+      <div class="price-tag">40.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Tam Bảo Kiếm Full 40.000₫ — đủ bộ!"></span><span class="cap-in">Tam Bảo Kiếm Full 40.000₫ — đủ bộ!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-kiem-7" data-kind="card" data-start="26.8" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">07/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:98px;height:122px" data-fl="float-6"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 80 C38 52 60 30 86 12 C76 28 62 46 42 72 Z" fill="currentColor"/><g transform="rotate(-41 48 70)"><rect x="35" y="66" width="28" height="8" rx="4" fill="var(--acc)"/></g><g transform="rotate(-41 30 80)"><rect x="25" y="74" width="10" height="24" rx="4" fill="var(--acc)"/></g></svg></div>
+      <h2 class="svc-name ">Yama/Tusita</h2>
+      
+      <div class="price-tag">10.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Yama hoặc Tusita chỉ 10.000₫!"></span><span class="cap-in">Yama hoặc Tusita chỉ 10.000₫!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-kiem-8" data-kind="card" data-start="29.6" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">08/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:98px;height:122px" data-fl="float-7"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-pink"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="45" y="6" width="10" height="44" rx="4" fill="var(--acc)"/><rect x="36" y="5" width="28" height="11" rx="4" fill="var(--acc)"/><circle cx="50" cy="64" r="27" fill="currentColor"/><circle cx="50" cy="60" r="10" fill="var(--acc)"/><rect x="44" y="60" width="12" height="19" rx="4" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name n-md">Lưỡi Hái/Gitar</h2>
+      
+      <div class="price-tag">15.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lưỡi Hái hay Gitar — 15.000₫!"></span><span class="cap-in">Lưỡi Hái hay Gitar — 15.000₫!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-kiem-9" data-kind="card" data-start="32.4" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 01</span><span class="cat-name">KIẾM &amp; VẬT PHẨM</span><span class="cat-count">09/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:98px;height:122px" data-fl="float-8"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="9"/><rect x="45" y="29" width="10" height="60" rx="4" fill="currentColor"/><rect x="27" y="39" width="46" height="9" rx="4.5" fill="var(--acc)"/><path d="M14 56 C16 78 32 90 50 90 C68 90 84 78 86 56 L75 65 C71 76 62 80 50 80 C38 80 29 76 25 65 Z" fill="currentColor"/></svg></div>
+      <h2 class="svc-name n-xs">Mỏ Neo/Dragon Stom/Dragon Huts</h2>
+      <p class="svc-desc">Chọn 1 món, ghi chú khi đặt</p>
+      <div class="price-tag">30.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Chọn 1 món trong 3 — chỉ 30.000₫!"></span><span class="cap-in">Chọn 1 món trong 3 — chỉ 30.000₫!</span></span></div></div>
+</section>
+<section class="clip scene scene-bill" id="s-bill-beli" data-kind="bill" data-start="35.2" data-duration="3.5" data-track-index="1">
+  <div class="stage">
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="bill-wrap"><div class="bill-pop">
+      <div class="bill-kicker">MỤC 02 / 04</div>
+      <div class="bill-no">02</div>
+      <h2 class="bill-title"><span class="bill-line">CÀY TIỀN</span><span class="bill-line">&amp; BELI</span></h2>
+      <p class="bill-sub">Beli 10M, 20M, 30M, 40M — nhận là giàu</p>
+      <div class="bill-chips"><div class="chip-ico tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div><div class="chip-ico tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div><div class="chip-ico tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div><div class="chip-ico tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div></div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.42"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Mục 2: Cày tiền &amp; Beli — 4 gói!"></span><span class="cap-in">Mục 2: Cày tiền &amp; Beli — 4 gói!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-beli-1" data-kind="card" data-start="38.7" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 02</span><span class="cat-name">CÀY TIỀN &amp; BELI</span><span class="cat-count">01/04</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:98px;height:122px" data-fl="float-9"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div>
+      <h2 class="svc-name ">Beli 10M</h2>
+      
+      <div class="price-tag">5.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Beli 10M chỉ 5.000₫ — rẻ hết nấc!"></span><span class="cap-in">Beli 10M chỉ 5.000₫ — rẻ hết nấc!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-beli-2" data-kind="card" data-start="41.5" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 02</span><span class="cat-name">CÀY TIỀN &amp; BELI</span><span class="cat-count">02/04</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF7A45;left:0px;top:0px;width:98px;height:122px" data-fl="float-10"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div>
+      <h2 class="svc-name ">Beli 20M</h2>
+      
+      <div class="price-tag">10.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Beli 20M 10.000₫ — tiền về đầy túi!"></span><span class="cap-in">Beli 20M 10.000₫ — tiền về đầy túi!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-beli-3" data-kind="card" data-start="44.3" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 02</span><span class="cat-name">CÀY TIỀN &amp; BELI</span><span class="cat-count">03/04</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#7CC6F2;left:0px;top:0px;width:98px;height:122px" data-fl="float-11"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      <div class="ribbon ribbon-hot">HOT</div>
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div>
+      <h2 class="svc-name ">Beli 30M</h2>
+      
+      <div class="price-tag">15.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Beli 30M 15.000₫ — HOT nhất mục Beli!"></span><span class="cap-in">Beli 30M 15.000₫ — HOT nhất mục Beli!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-beli-4" data-kind="card" data-start="47.1" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 02</span><span class="cat-name">CÀY TIỀN &amp; BELI</span><span class="cat-count">04/04</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:98px;height:122px" data-fl="float-12"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div>
+      <h2 class="svc-name ">Beli 40M</h2>
+      
+      <div class="price-tag">20.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Beli 40M 20.000₫ — giàu sụ!"></span><span class="cap-in">Beli 40M 20.000₫ — giàu sụ!</span></span></div></div>
+</section>
+<section class="clip scene scene-bill" id="s-bill-raid" data-kind="bill" data-start="49.9" data-duration="3.5" data-track-index="1">
+  <div class="stage">
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="bill-wrap"><div class="bill-pop">
+      <div class="bill-kicker">MỤC 03 / 04</div>
+      <div class="bill-no">03</div>
+      <h2 class="bill-title"><span class="bill-line">SEA EVENT</span><span class="bill-line">&amp; RAID</span></h2>
+      <p class="bill-sub">Raid Thường, Raid Mochi, Lôi V2, Control V2…</p>
+      <div class="bill-chips"><div class="chip-ico tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 44 C20 23 35 11 50 11 C65 11 80 23 80 44 L80 60 L67 67 V82 H33 V67 L20 60 Z" fill="currentColor"/><circle cx="38" cy="44" r="8" fill="var(--acc)"/><circle cx="62" cy="44" r="8" fill="var(--acc)"/><rect x="44" y="63" width="12" height="14" rx="3" fill="var(--acc)"/><rect x="46" y="46" width="8" height="14" rx="3" fill="currentColor"/></svg></div><div class="chip-ico tone-pink"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="60" r="32" fill="currentColor"/><path d="M28 50 C38 36 62 36 72 50" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round"/><rect x="46" y="16" width="9" height="18" rx="4" fill="var(--acc)"/><path d="M55 23 C65 12 79 12 84 21 C73 29 61 29 55 23 Z" fill="var(--acc)"/></svg></div><div class="chip-ico tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M60 5 L22 57 H45 L36 95 L80 39 H55 Z" fill="currentColor"/></svg></div><div class="chip-ico tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 62 C24 40 38 30 50 30 C62 30 76 40 82 62 Z" fill="currentColor"/><rect x="45" y="27" width="10" height="10" rx="3" fill="var(--acc)"/><ellipse cx="50" cy="67" rx="43" ry="10" fill="currentColor"/><rect x="22" y="57" width="56" height="9" rx="2" fill="var(--acc)"/></svg></div><div class="chip-ico tone-berry"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 87 C20 65 9 49 9 34 C9 20 21 11 34 11 C42 11 48 16 50 23 C52 16 58 11 66 11 C79 11 91 20 91 34 C91 49 80 65 50 87 Z" fill="currentColor"/></svg></div></div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.42"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Mục 3: Sea Event &amp; Raid — 5 dịch vụ!"></span><span class="cap-in">Mục 3: Sea Event &amp; Raid — 5 dịch vụ!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-raid-1" data-kind="card" data-start="53.4" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 03</span><span class="cat-name">SEA EVENT &amp; RAID</span><span class="cat-count">01/05</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:98px;height:122px" data-fl="float-13"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 44 C20 23 35 11 50 11 C65 11 80 23 80 44 L80 60 L67 67 V82 H33 V67 L20 60 Z" fill="currentColor"/><circle cx="38" cy="44" r="8" fill="var(--acc)"/><circle cx="62" cy="44" r="8" fill="var(--acc)"/><rect x="44" y="63" width="12" height="14" rx="3" fill="var(--acc)"/><rect x="46" y="46" width="8" height="14" rx="3" fill="currentColor"/></svg></div>
+      <h2 class="svc-name ">Raid Thường</h2>
+      
+      <div class="price-tag">10.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Raid Thường 10.000₫ — chiến raid liền!"></span><span class="cap-in">Raid Thường 10.000₫ — chiến raid liền!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-raid-2" data-kind="card" data-start="56.2" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 03</span><span class="cat-name">SEA EVENT &amp; RAID</span><span class="cat-count">02/05</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:98px;height:122px" data-fl="float-14"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-pink"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="60" r="32" fill="currentColor"/><path d="M28 50 C38 36 62 36 72 50" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round"/><rect x="46" y="16" width="9" height="18" rx="4" fill="var(--acc)"/><path d="M55 23 C65 12 79 12 84 21 C73 29 61 29 55 23 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Raid Mochi</h2>
+      
+      <div class="price-tag">20.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Raid Mochi 20.000₫ — săn trái Mochi!"></span><span class="cap-in">Raid Mochi 20.000₫ — săn trái Mochi!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-raid-3" data-kind="card" data-start="59" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 03</span><span class="cat-name">SEA EVENT &amp; RAID</span><span class="cat-count">03/05</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:98px;height:122px" data-fl="float-15"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M60 5 L22 57 H45 L36 95 L80 39 H55 Z" fill="currentColor"/></svg></div>
+      <h2 class="svc-name ">Lôi V2</h2>
+      
+      <div class="price-tag">40.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lôi V2 40.000₫ — sét đánh cực cháy!"></span><span class="cap-in">Lôi V2 40.000₫ — sét đánh cực cháy!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-raid-4" data-kind="card" data-start="61.8" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 03</span><span class="cat-name">SEA EVENT &amp; RAID</span><span class="cat-count">04/05</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF7A45;left:0px;top:0px;width:98px;height:122px" data-fl="float-16"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      <div class="ribbon ribbon-best">BEST</div>
+      <div class="icon-tile tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 62 C24 40 38 30 50 30 C62 30 76 40 82 62 Z" fill="currentColor"/><rect x="45" y="27" width="10" height="10" rx="3" fill="var(--acc)"/><ellipse cx="50" cy="67" rx="43" ry="10" fill="currentColor"/><rect x="22" y="57" width="56" height="9" rx="2" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Control V2</h2>
+      
+      <div class="price-tag">150.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Control V2 150.000₫ — BEST của mục Raid!"></span><span class="cap-in">Control V2 150.000₫ — BEST của mục Raid!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-raid-5" data-kind="card" data-start="64.6" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 03</span><span class="cat-name">SEA EVENT &amp; RAID</span><span class="cat-count">05/05</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#7CC6F2;left:0px;top:0px;width:98px;height:122px" data-fl="float-17"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-berry"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 87 C20 65 9 49 9 34 C9 20 21 11 34 11 C42 11 48 16 50 23 C52 16 58 11 66 11 C79 11 91 20 91 34 C91 49 80 65 50 87 Z" fill="currentColor"/></svg></div>
+      <h2 class="svc-name n-sm">Kéo Tym về Tiki/Hidra</h2>
+      
+      <div class="price-tag">20.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Kéo Tym về Tiki/Hidra chỉ 20.000₫!"></span><span class="cap-in">Kéo Tym về Tiki/Hidra chỉ 20.000₫!</span></span></div></div>
+</section>
+<section class="clip scene scene-bill" id="s-bill-cap" data-kind="bill" data-start="67.4" data-duration="3.5" data-track-index="1">
+  <div class="stage">
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="bill-wrap"><div class="bill-pop">
+      <div class="bill-kicker">MỤC 04 / 04</div>
+      <div class="bill-no">04</div>
+      <h2 class="bill-title"><span class="bill-line">CÀY CẤP</span><span class="bill-line">&amp; TỘC V4</span></h2>
+      <p class="bill-sub">Gạt Cần, Gear, Tộc Cá, Người Máy, Level…</p>
+      <div class="bill-chips"><div class="chip-ico tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="72" width="72" height="14" rx="7" fill="var(--acc)"/><g transform="rotate(22 50 70)"><rect x="45" y="22" width="10" height="52" rx="5" fill="currentColor"/></g><circle cx="76" cy="24" r="14" fill="currentColor"/></svg></div><div class="chip-ico tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/><g transform="rotate(45 50 50)"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/></g><circle cx="50" cy="50" r="31"/></g><circle cx="50" cy="50" r="12" fill="var(--acc)"/></svg></div><div class="chip-ico tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/><g transform="rotate(45 50 50)"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/></g><circle cx="50" cy="50" r="31"/></g><circle cx="50" cy="50" r="12" fill="var(--acc)"/></svg></div><div class="chip-ico tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 52 C22 28 54 26 70 52 C54 78 22 76 8 52 Z" fill="currentColor"/><path d="M68 52 L94 28 V76 Z" fill="currentColor"/><circle cx="27" cy="45" r="5.5" fill="var(--acc)"/></svg></div><div class="chip-ico tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="26" y="16" width="6" height="18" rx="3" fill="currentColor"/><circle cx="29" cy="13" r="6.5" fill="var(--acc)"/><rect x="20" y="30" width="60" height="46" rx="12" fill="currentColor"/><circle cx="38" cy="51" r="8" fill="var(--acc)"/><circle cx="62" cy="51" r="8" fill="var(--acc)"/><rect x="38" y="64" width="24" height="5" rx="2.5" fill="var(--acc)"/><rect x="32" y="82" width="36" height="10" rx="4" fill="currentColor"/></svg></div></div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.42"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Mục 4: Cày cấp &amp; Tộc V4 — 9 dịch vụ!"></span><span class="cap-in">Mục 4: Cày cấp &amp; Tộc V4 — 9 dịch vụ!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-cap-1" data-kind="card" data-start="70.9" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">01/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:98px;height:122px" data-fl="float-18"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="72" width="72" height="14" rx="7" fill="var(--acc)"/><g transform="rotate(22 50 70)"><rect x="45" y="22" width="10" height="52" rx="5" fill="currentColor"/></g><circle cx="76" cy="24" r="14" fill="currentColor"/></svg></div>
+      <h2 class="svc-name ">Gạt Cần</h2>
+      
+      <div class="price-tag">25.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Gạt Cần 25.000₫ — chốt liền tay!"></span><span class="cap-in">Gạt Cần 25.000₫ — chốt liền tay!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-cap-2" data-kind="card" data-start="73.7" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">02/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:98px;height:122px" data-fl="float-19"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/><g transform="rotate(45 50 50)"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/></g><circle cx="50" cy="50" r="31"/></g><circle cx="50" cy="50" r="12" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Gear 1/2/3</h2>
+      <p class="svc-desc">Mỗi Gear</p>
+      <div class="price-tag">15.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Gear 1/2/3 — 15.000₫ mỗi Gear!"></span><span class="cap-in">Gear 1/2/3 — 15.000₫ mỗi Gear!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-cap-3" data-kind="card" data-start="76.5" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">03/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:98px;height:122px" data-fl="float-20"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      <div class="ribbon ribbon-hot">HOT</div>
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/><g transform="rotate(45 50 50)"><rect x="42" y="6" width="16" height="26" rx="5"/><rect x="42" y="68" width="16" height="26" rx="5"/><rect x="6" y="42" width="26" height="16" rx="5"/><rect x="68" y="42" width="26" height="16" rx="5"/></g><circle cx="50" cy="50" r="31"/></g><circle cx="50" cy="50" r="12" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Full Gear</h2>
+      
+      <div class="price-tag">100.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Full Gear 100.000₫ — HOT, chơi tới bến!"></span><span class="cap-in">Full Gear 100.000₫ — HOT, chơi tới bến!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-cap-4" data-kind="card" data-start="79.3" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">04/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:98px;height:122px" data-fl="float-21"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 52 C22 28 54 26 70 52 C54 78 22 76 8 52 Z" fill="currentColor"/><path d="M68 52 L94 28 V76 Z" fill="currentColor"/><circle cx="27" cy="45" r="5.5" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Tộc Cá</h2>
+      
+      <div class="price-tag">50.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Tộc Cá 50.000₫ — lặn sâu bứt phá!"></span><span class="cap-in">Tộc Cá 50.000₫ — lặn sâu bứt phá!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-cap-5" data-kind="card" data-start="82.1" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">05/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF7A45;left:0px;top:0px;width:98px;height:122px" data-fl="float-22"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="26" y="16" width="6" height="18" rx="3" fill="currentColor"/><circle cx="29" cy="13" r="6.5" fill="var(--acc)"/><rect x="20" y="30" width="60" height="46" rx="12" fill="currentColor"/><circle cx="38" cy="51" r="8" fill="var(--acc)"/><circle cx="62" cy="51" r="8" fill="var(--acc)"/><rect x="38" y="64" width="24" height="5" rx="2.5" fill="var(--acc)"/><rect x="32" y="82" width="36" height="10" rx="4" fill="currentColor"/></svg></div>
+      <h2 class="svc-name ">Người Máy</h2>
+      
+      <div class="price-tag">200.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Người Máy 200.000₫ — hàng khủng đây rồi!"></span><span class="cap-in">Người Máy 200.000₫ — hàng khủng đây rồi!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-cap-6" data-kind="card" data-start="84.9" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">06/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#7CC6F2;left:0px;top:0px;width:98px;height:122px" data-fl="float-23"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-leaf"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="64" width="16" height="25" rx="4" fill="currentColor"/><rect x="36" y="50" width="16" height="39" rx="4" fill="currentColor"/><rect x="58" y="34" width="16" height="55" rx="4" fill="currentColor"/><path d="M50 7 L73 23 H60 V35 H40 V23 H27 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Lv 1–Max</h2>
+      
+      <div class="price-tag">90.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lv 1–Max 90.000₫ — cày thẳng tới Max!"></span><span class="cap-in">Lv 1–Max 90.000₫ — cày thẳng tới Max!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-cap-7" data-kind="card" data-start="87.7" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">07/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:98px;height:122px" data-fl="float-24"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-mint"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="64" width="16" height="25" rx="4" fill="currentColor"/><rect x="36" y="50" width="16" height="39" rx="4" fill="currentColor"/><rect x="58" y="34" width="16" height="55" rx="4" fill="currentColor"/><path d="M50 7 L73 23 H60 V35 H40 V23 H27 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Lv 700–Max</h2>
+      
+      <div class="price-tag">50.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lv 700–Max 50.000₫ — lên Max gọn lẹ!"></span><span class="cap-in">Lv 700–Max 50.000₫ — lên Max gọn lẹ!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-r" id="s-card-cap-8" data-kind="card" data-start="90.5" data-duration="2.8" data-track-index="1" data-flip="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">08/09</span></div>
+    <div class="ch-slot ch-slot-left"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="right:14px;top:262px"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:98px;height:122px" data-fl="float-25"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-sky"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="64" width="16" height="25" rx="4" fill="currentColor"/><rect x="36" y="50" width="16" height="39" rx="4" fill="currentColor"/><rect x="58" y="34" width="16" height="55" rx="4" fill="currentColor"/><path d="M50 7 L73 23 H60 V35 H40 V23 H27 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Lv 1500–Max</h2>
+      
+      <div class="price-tag">30.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lv 1500–Max 30.000₫ — chạm đỉnh Max!"></span><span class="cap-in">Lv 1500–Max 30.000₫ — chạm đỉnh Max!</span></span></div></div>
+</section>
+<section class="clip scene scene-card tilt-l" id="s-card-cap-9" data-kind="card" data-start="93.3" data-duration="2.8" data-track-index="1">
+  <div class="stage">
+    <div class="cat-pill"><span class="cat-no">MỤC 04</span><span class="cat-name">CÀY CẤP &amp; TỘC V4</span><span class="cat-count">09/09</span></div>
+    <div class="ch-slot ch-slot-right"><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="balloon-slot" style="left:14px;top:262px"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:98px;height:122px" data-fl="float-26"></div></div>
+    <div class="card-wrap"><div class="card-pop">
+      
+      <div class="icon-tile tone-lavender"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="64" width="16" height="25" rx="4" fill="currentColor"/><rect x="36" y="50" width="16" height="39" rx="4" fill="currentColor"/><rect x="58" y="34" width="16" height="55" rx="4" fill="currentColor"/><path d="M50 7 L73 23 H60 V35 H40 V23 H27 Z" fill="var(--acc)"/></svg></div>
+      <h2 class="svc-name ">Lv 1800–3000</h2>
+      
+      <div class="price-tag">75.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.44"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lv 1800–3000 75.000₫ — leo top liền!"></span><span class="cap-in">Lv 1800–3000 75.000₫ — leo top liền!</span></span></div></div>
+</section>
+<section class="clip scene scene-combo" id="s-combo" data-kind="combo" data-start="96.1" data-duration="8.5" data-track-index="1">
+  <div class="stage">
+    <div class="balloon-slot combo-b1"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:104px;height:129px" data-fl="float-2"></div></div>
+    <div class="balloon-slot combo-b2"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:92px;height:114px" data-fl="float-3"></div></div>
+    <div class="ch-slot combo-ch-left"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="ch-slot combo-ch-right"><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="confetti-field" data-at="2.16" style="top:56%"></div>
+    <div class="confetti-field" data-at="5.3" style="top:50%"></div>
+    <div class="combo-wrap"><div class="combo-pop">
+      <div class="combo-tag">COMBO</div>
+      <h2 class="combo-title">COMBO TIẾT KIỆM</h2>
+      <ul class="combo-list"><li class="combo-row"><span class="tick"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 52 L38 74 L84 26" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Lv Max</span></li><li class="combo-row"><span class="tick"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 52 L38 74 L84 26" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Sougutar</span></li><li class="combo-row"><span class="tick"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 52 L38 74 L84 26" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CDK</span></li><li class="combo-row"><span class="tick"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 52 L38 74 L84 26" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Gạt Cần</span></li><li class="combo-row"><span class="tick"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 52 L38 74 L84 26" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>1 Tộc V4</span></li></ul>
+      <div class="price-tag combo-price">250.000₫</div>
+      <div class="combo-ribbon">TIẾT KIỆM NHẤT</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.35" data-until="2.3"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Combo Lv Max + Sougutar + CDK + Gạt Cần + 1 Tộc V4"></span><span class="cap-in">Combo Lv Max + Sougutar + CDK + Gạt Cần + 1 Tộc V4</span></span></div><div class="cap" data-at="2.5" data-until="5.6"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Trọn gói chỉ 250.000₫ — quá hời!"></span><span class="cap-in">Trọn gói chỉ 250.000₫ — quá hời!</span></span></div><div class="cap" data-at="5.8"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Chi tiết inbox Tờ Nhân Gear 5 Shop!"></span><span class="cap-in">Chi tiết inbox Tờ Nhân Gear 5 Shop!</span></span></div></div>
+</section>
+<section class="clip scene scene-advice" id="s-advice" data-kind="advice" data-start="104.6" data-duration="7.5" data-track-index="1">
+  <div class="stage">
+    <div class="ch-slot adv-ch"><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="adv-head">
+      <div class="bill-kicker">LỜI KHUYÊN</div>
+      <h2 class="adv-title"><span>NGƯỜI MỚI?</span><span class="hl">NGÂN SÁCH HẠN CHẾ?</span></h2>
+    </div>
+    <div class="adv-list"><div class="adv-item">
+      <div class="icon-tile tone-leaf"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 L62 30 L57 62 H43 L38 30 Z" fill="currentColor"/><rect x="31" y="59" width="38" height="10" rx="5" fill="var(--acc)"/><rect x="45" y="67" width="10" height="21" rx="4" fill="var(--acc)"/></svg></div>
+      <div class="adv-info"><div class="adv-name">Lấy Good</div><div class="adv-note"><span>Gợi ý cho người mới</span></div></div>
+      <div class="price-tag">20.000₫</div>
+    </div><div class="adv-item">
+      <div class="icon-tile tone-butter"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="78" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="64" rx="34" ry="12" fill="currentColor"/><ellipse cx="50" cy="50" rx="34" ry="12" fill="var(--acc)"/><ellipse cx="50" cy="36" rx="34" ry="12" fill="currentColor"/><rect x="46" y="26" width="8" height="20" rx="3" fill="var(--acc)" opacity=".55"/></svg></div>
+      <div class="adv-info"><div class="adv-name">Beli 10M</div><div class="adv-note"><span>Gói Beli nhỏ nhất</span></div></div>
+      <div class="price-tag">5.000₫</div>
+    </div><div class="adv-item">
+      <div class="icon-tile tone-coral"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M12 74 L8 26 L30 44 L50 12 L70 44 L92 26 L88 74 Z" fill="currentColor"/><rect x="13" y="78" width="74" height="11" rx="5.5" fill="var(--acc)"/></svg></div>
+      <div class="adv-info"><div class="adv-name">Combo</div><div class="adv-note"><span>Lv Max + Sougutar + CDK</span><span>+ Gạt Cần + 1 Tộc V4</span></div></div>
+      <div class="price-tag">250.000₫</div>
+    </div></div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.35" data-until="2.2"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Người mới, ngân sách hạn chế?"></span><span class="cap-in">Người mới, ngân sách hạn chế?</span></span></div><div class="cap" data-at="2.4" data-until="5.2"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Lấy Good 20k, Beli 10M 5k hoặc Combo 250k!"></span><span class="cap-in">Lấy Good 20k, Beli 10M 5k hoặc Combo 250k!</span></span></div><div class="cap" data-at="5.4"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Chọn gói hợp túi — inbox shop ngay!"></span><span class="cap-in">Chọn gói hợp túi — inbox shop ngay!</span></span></div></div>
+</section>
+<section class="clip scene scene-cta" id="s-cta" data-kind="cta" data-start="112.1" data-duration="7.9" data-track-index="1">
+  <div class="stage">
+    <div class="balloon-slot cta-b1"><div class="balloon" style="--bc:#FF8FB3;left:0px;top:0px;width:112px;height:139px" data-fl="float-4"></div></div>
+    <div class="balloon-slot cta-b2"><div class="balloon" style="--bc:#FFD21F;left:0px;top:0px;width:92px;height:114px" data-fl="float-5"></div></div>
+    <div class="balloon-slot cta-b3"><div class="balloon" style="--bc:#6FE0C2;left:0px;top:0px;width:104px;height:129px" data-fl="float-6"></div></div>
+    <div class="balloon-slot cta-b4"><div class="balloon" style="--bc:#A98BFF;left:0px;top:0px;width:88px;height:109px" data-fl="float-7"></div></div>
+    <div class="cta-chars"><div class="ch" style="--skin:#C98B5E;--top:#1FAA4B;--bottom:#2B3350;--hair:#2A1B12">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-down"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-cap" style="--hc:#FF7A45"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div><div class="ch" style="--skin:#F0C29B;--top:#FF8FB3;--bottom:#6C56D9;--hair:#5A2E1B">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-bow" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div><div class="ch" style="--skin:#D9A273;--top:#3E9BE0;--bottom:#3A2E4F;--hair:#161616">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-sword"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-straw" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div><div class="ch" style="--skin:#8D5A3B;--top:#FF7A45;--bottom:#242A45;--hair:#121212">
+  <div class="ch-figure"><div class="ch-bounce">
+    <div class="ch-leg ch-leg-l"></div><div class="ch-leg ch-leg-r"></div>
+    <div class="ch-arm ch-arm-l"><div class="ch-hand"></div></div>
+    <div class="ch-arm ch-arm-r ch-arm-wave"><div class="ch-hand"></div></div>
+    <div class="ch-torso"><div class="ch-zip"></div></div>
+    <div class="ch-head"><div class="ch-hat ch-hat-crown" style="--hc:#FFD21F"></div><div class="ch-hair"></div><div class="ch-eye ch-eye-l"></div><div class="ch-eye ch-eye-r"></div><div class="ch-mouth"></div></div>
+  </div></div>
+  <div class="ch-shadow"></div>
+</div></div>
+    <div class="confetti-field" data-at="1.02" style="top:62%"></div>
+    <div class="confetti-field" data-at="4.3" style="top:62%"></div>
+    <div class="cta-logo"><img data-var-src="logo" src="assets/logo.jpg" alt="Royal Gaming" /></div>
+    <div class="cta-channel" data-var-text="channelName">ROYAL GAMING</div>
+    <div class="cta-shop" data-var-text="shopName">Tờ Nhân Gear 5 Shop</div>
+    <div class="cta-btn-wrap"><div class="cta-btn" data-var-text="ctaText">INBOX NGAY</div></div>
+    <div class="cta-sub">Cày thuê Blox Fruits — giá rẻ, nhanh gọn</div>
+  </div>
+  <div class="caps"><div class="cap" data-at="0.4" data-until="2.2"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Còn chần chờ gì nữa?"></span><span class="cap-in">Còn chần chờ gì nữa?</span></span></div><div class="cap" data-at="2.4" data-until="5.2"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Inbox ngay cho Tờ Nhân Gear 5 Shop!"></span><span class="cap-in">Inbox ngay cho Tờ Nhân Gear 5 Shop!</span></span></div><div class="cap" data-at="5.4"><span class="cap-text"><span class="cap-outline" aria-hidden="true" data-text="Cày nhanh – Uy tín – Bảo mật!"></span><span class="cap-in">Cày nhanh – Uy tín – Bảo mật!</span></span></div></div>
+</section>
+      <audio id="bgm" src="assets/music.wav" data-start="0" data-duration="120" data-track-index="2" data-volume="0.85" data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0},{"t":0.5,"v":0.85},{"t":0.52,"v":0.85},{"t":0.64,"v":0.306},{"t":14.706,"v":0.306},{"t":15.026,"v":0.85},{"t":15.69,"v":0.85},{"t":15.81,"v":0.306},{"t":55.272,"v":0.306},{"t":55.592,"v":0.85},{"t":56.29,"v":0.85},{"t":56.41,"v":0.306},{"t":58.347,"v":0.306},{"t":58.667,"v":0.85},{"t":59.09,"v":0.85},{"t":59.21,"v":0.306},{"t":72.998,"v":0.306},{"t":73.318,"v":0.85},{"t":73.79,"v":0.85},{"t":73.91,"v":0.306},{"t":81.202,"v":0.306},{"t":81.522,"v":0.85},{"t":82.19,"v":0.85},{"t":82.31,"v":0.306},{"t":118.35,"v":0.306},{"t":119.95,"v":0}]}]}'></audio>
+      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="120" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script>
+﻿// Master timeline — deterministic, seek-safe. Built from DOM data-* attributes baked by tools/build.mjs.
+// Every scene's main container is visible at its start instant (opacity 1 in the "from" state), so a frame
+// sampled exactly on a cut boundary never shows an empty stage.
+(function () {
+  const root = document.getElementById("root");
+  const DUR = parseFloat(root.dataset.duration);
+  const tl = gsap.timeline({ paused: true });
+  const q = (sc, sel) => sc.querySelector(sel);
+  const qa = (sc, sel) => Array.from(sc.querySelectorAll(sel));
+
+  // ---------- Ambient loops (persistent world) ----------
+  [[".sw-a", 1.5], [".sw-b", 1.9], [".sw-c", 2.4]].forEach(([sel, d]) => {
+    const reps = Math.max(0, Math.floor(DUR / (d * 2)) - 1);
+    tl.fromTo(sel, { opacity: 0.4 }, { opacity: 1, duration: d, ease: "sine.inOut", yoyo: true, repeat: reps, stagger: 0.05 }, 0);
+  });
+  [[".li-0", 1.1], [".li-1", 1.4], [".li-2", 1.8]].forEach(([sel, d]) => {
+    const reps = Math.max(0, Math.floor(DUR / (d * 2)) - 1);
+    tl.fromTo(sel, { opacity: 0.62 }, { opacity: 1, duration: d, ease: "sine.inOut", yoyo: true, repeat: reps, stagger: 0.08 }, 0);
+  });
+  tl.fromTo(".balloon", { y: 0 }, { y: -22, duration: 2.1, ease: "sine.inOut", yoyo: true, repeat: Math.floor(DUR / 4.2) + 4, stagger: 0.12 }, 0);
+  tl.fromTo(".badge-logo-img", { scale: 1 }, { scale: 1.08, duration: 2.6, ease: "sine.inOut", yoyo: true, repeat: Math.floor(DUR / 5.4), transformOrigin: "50% 50%" }, 0.4);
+
+  // ---------- Confetti / particle fields (particle-burst rule) ----------
+  const prand = (n) => {
+    const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  const PALETTE = ["#FFD21F", "#FF7A45", "#6FE0C2", "#FF8FB3", "#A98BFF", "#7CC6F2"];
+  document.querySelectorAll(".confetti-field").forEach((field, fi) => {
+    const scene = field.closest(".scene");
+    const S = parseFloat(scene.dataset.start);
+    const at = parseFloat(field.dataset.at || "1");
+    const FLIGHT = 1.7, G = 1350, FADE = 0.28, COUNT = 28, CONE = 0.72;
+    const parts = [];
+    for (let i = 0; i < COUNT; i++) {
+      const el = document.createElement("div");
+      el.className = "particle";
+      const size = 12 + prand(fi * 50 + i * 3 + 1) * 16;
+      el.style.width = size + "px";
+      el.style.height = size * 0.62 + "px";
+      el.style.background = PALETTE[(i + fi) % PALETTE.length];
+      field.appendChild(el);
+      const ang = -Math.PI / 2 + (prand(i * 5 + 2 + fi * 31) * 2 - 1) * CONE;
+      const sp = 520 + prand(i * 7 + 3 + fi * 17) * 620;
+      parts.push({ el, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, spin: (prand(i * 11 + 4) * 2 - 1) * 360 });
+    }
+    const drive = { T: 0 };
+    tl.fromTo(
+      drive,
+      { T: 0 },
+      {
+        T: 1,
+        duration: FLIGHT,
+        ease: "none",
+        onUpdate: () => {
+          const t = drive.T * FLIGHT;
+          const fade = Math.min(1, (1 - drive.T) / FADE);
+          parts.forEach((p) => {
+            const x = p.vx * t;
+            const y = p.vy * t + 0.5 * G * t * t;
+            p.el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px) rotate(" + (p.spin * t).toFixed(1) + "deg)";
+            p.el.style.opacity = String(drive.T === 0 ? 0 : fade);
+          });
+        },
+      },
+      S + at
+    );
+    tl.to(parts.map((p) => p.el), { scale: 0, duration: 0.2, ease: "power2.in" }, S + at + FLIGHT - 0.2);
+  });
+
+  // ---------- Chapter billboards ----------
+  document.querySelectorAll('.scene[data-kind="bill"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    const stage = q(sc, ".stage");
+    const pop = q(sc, ".bill-pop");
+    tl.fromTo(stage, { scale: 1.0, y: 0 }, { scale: 1.045, y: -14, duration: D, ease: "none" }, S);
+    tl.fromTo(pop, { scale: 1.16, y: 44, opacity: 1 }, { scale: 1, y: 0, opacity: 1, duration: 0.4, ease: "power4.out" }, S);
+    tl.fromTo(q(sc, ".bill-no"), { scale: 0, rotation: -18, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.42, ease: "back.out(1.9)" }, S + 0.06);
+    tl.fromTo(q(sc, ".bill-kicker"), { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, S + 0.14);
+    qa(sc, ".bill-line").forEach((line, i) => {
+      tl.fromTo(line, { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.36, ease: "power4.out" }, S + 0.2 + i * 0.08);
+    });
+    tl.fromTo(q(sc, ".bill-sub"), { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, S + 0.36);
+    qa(sc, ".chip-ico").forEach((chip, i) => {
+      tl.fromTo(chip, { scale: 0, opacity: 0, rotation: i % 2 ? 14 : -14 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.34, ease: "back.out(2)" }, S + 0.44 + i * 0.06);
+    });
+    qa(sc, ".ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 90 }, { scale: 1, y: 0, duration: 0.48, ease: "back.out(1.6)" }, S + 0.04 + i * 0.09);
+    });
+    tl.to(pop, { scale: 1.07, opacity: 0, y: -20, duration: 0.2, ease: "power2.in" }, S + D - 0.22);
+  });
+
+  // ---------- Service cards ----------
+  document.querySelectorAll('.scene[data-kind="card"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    const flip = sc.dataset.flip === "1" ? 1 : -1;
+    const stage = q(sc, ".stage");
+    const pop = q(sc, ".card-pop");
+    tl.fromTo(stage, { scale: 1.0, y: 0 }, { scale: 1.045, y: -14, duration: D, ease: "none" }, S);
+    tl.fromTo(q(sc, ".cat-pill"), { y: -26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "power3.out" }, S);
+    tl.fromTo(pop, { scale: 0.82, y: 130, rotation: flip * 7, opacity: 1 }, { scale: 1, y: 0, rotation: 0, opacity: 1, duration: 0.44, ease: "back.out(1.5)" }, S);
+    tl.fromTo(q(sc, ".icon-tile"), { scale: 0, rotation: -28 }, { scale: 1, rotation: 0, duration: 0.38, ease: "back.out(2)" }, S + 0.05);
+    tl.fromTo(q(sc, ".svc-name"), { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, S + 0.09);
+    const desc = q(sc, ".svc-desc");
+    if (desc) tl.fromTo(desc, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, S + 0.14);
+    tl.fromTo(q(sc, ".price-tag"), { scale: 0, rotation: -16 }, { scale: 1, rotation: -3, duration: 0.42, ease: "back.out(2.1)" }, S + 0.17);
+    const ribbon = q(sc, ".ribbon");
+    if (ribbon) tl.fromTo(ribbon, { scale: 0, rotation: 26, opacity: 0 }, { scale: 1, rotation: 9, opacity: 1, duration: 0.36, ease: "back.out(2.1)" }, S + 0.24);
+    const fig = q(sc, ".ch-figure");
+    if (fig) {
+      tl.fromTo(fig, { scale: 0, y: 90 }, { scale: 1, y: 0, duration: 0.46, ease: "back.out(1.6)" }, S + 0.04);
+      const b = q(sc, ".ch-bounce");
+      if (b) tl.fromTo(b, { y: 0 }, { y: -12, duration: 0.34, ease: "sine.inOut", yoyo: true, repeat: 4 }, S + 0.52);
+    }
+    const bslot = q(sc, ".balloon-slot");
+    if (bslot) tl.fromTo(bslot, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.9)" }, S + 0.1);
+  });
+
+  // ---------- Intro ----------
+  document.querySelectorAll('.scene[data-kind="intro"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    const a = q(sc, ".intro-a");
+    const b = q(sc, ".intro-b");
+    tl.fromTo(q(sc, ".stage"), { scale: 1.0, y: 0 }, { scale: 1.045, y: -14, duration: D, ease: "none" }, S);
+    // Panel A
+    tl.fromTo(q(sc, ".intro-logo"), { scale: 0.5, rotation: -26, opacity: 1 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.58, ease: "back.out(1.7)" }, S);
+    tl.fromTo(q(sc, ".intro-bill"), { scale: 0.84, y: 70, opacity: 1 }, { scale: 1, y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.5)" }, S);
+    tl.fromTo(q(sc, ".intro-a .bill-kicker"), { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, S + 0.24);
+    qa(sc, ".intro-a .bill-line").forEach((line, i) => {
+      tl.fromTo(line, { y: 100, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power4.out" }, S + 0.3 + i * 0.11);
+    });
+    tl.fromTo(q(sc, ".intro-a .bill-sub"), { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, S + 0.64);
+    qa(sc, ".intro-a .ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 100 }, { scale: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, S + 0.42 + i * 0.1);
+      const bn = fig.querySelector(".ch-bounce");
+      if (bn) tl.fromTo(bn, { y: 0 }, { y: -12, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 3 }, S + 1.05 + i * 0.1);
+    });
+    qa(sc, ".intro-a .balloon-slot").forEach((slot, i) => {
+      tl.fromTo(slot, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.9)" }, S + 0.6 + i * 0.1);
+    });
+    // Panel A exits, Panel B enters
+    const cutT = 3.25;
+    tl.to(a, { opacity: 0, y: -70, scale: 0.94, duration: 0.26, ease: "power2.in" }, S + cutT - 0.28);
+    tl.set(b, { opacity: 1 }, S + cutT - 0.02);
+    tl.fromTo(q(sc, ".intro-b .intro-b-bill"), { scale: 1.24, opacity: 1, y: 40 }, { scale: 1, opacity: 1, y: 0, duration: 0.42, ease: "power4.out" }, S + cutT);
+    tl.fromTo(q(sc, ".intro-big"), { scale: 0, rotation: -12 }, { scale: 1, rotation: -3, duration: 0.46, ease: "back.out(2.2)" }, S + cutT + 0.14);
+    tl.fromTo(q(sc, ".intro-b .bill-kicker"), { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, S + cutT + 0.1);
+    tl.fromTo(q(sc, ".intro-b-sub"), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, S + cutT + 0.32);
+    qa(sc, ".intro-b .chip").forEach((chip, i) => {
+      tl.fromTo(chip, { scale: 0, opacity: 0, y: 24 }, { scale: 1, opacity: 1, y: 0, duration: 0.32, ease: "back.out(2)" }, S + cutT + 0.42 + i * 0.06);
+    });
+    qa(sc, ".intro-b .ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 100 }, { scale: 1, y: 0, duration: 0.48, ease: "back.out(1.6)" }, S + cutT + 0.04 + i * 0.09);
+      const bn = fig.querySelector(".ch-bounce");
+      if (bn) tl.fromTo(bn, { y: 0 }, { y: -12, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 6 }, S + cutT + 0.7 + i * 0.1);
+    });
+    qa(sc, ".intro-b .balloon-slot").forEach((slot, i) => {
+      tl.fromTo(slot, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.9)" }, S + cutT + 0.26 + i * 0.1);
+    });
+  });
+
+  // ---------- Combo spotlight ----------
+  document.querySelectorAll('.scene[data-kind="combo"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    tl.fromTo(q(sc, ".stage"), { scale: 1.0, y: 0 }, { scale: 1.05, y: -18, duration: D, ease: "none" }, S);
+    tl.fromTo(q(sc, ".combo-pop"), { scale: 0.86, y: 110, opacity: 1, rotation: -3 }, { scale: 1, y: 0, opacity: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)" }, S);
+    tl.fromTo(q(sc, ".combo-tag"), { scale: 0, rotation: -30 }, { scale: 1, rotation: -8, duration: 0.38, ease: "back.out(2.1)" }, S + 0.1);
+    tl.fromTo(q(sc, ".combo-title"), { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "power3.out" }, S + 0.08);
+    qa(sc, ".combo-row").forEach((row, i) => {
+      tl.fromTo(row, { x: -46, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, S + 0.24 + i * 0.13);
+      tl.fromTo(row.querySelector(".tick"), { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.32, ease: "back.out(2.2)" }, S + 0.33 + i * 0.13);
+    });
+    tl.fromTo(q(sc, ".combo-price"), { scale: 0, rotation: 12, opacity: 0 }, { scale: 1, rotation: -3, opacity: 1, duration: 0.46, ease: "back.out(2.2)" }, S + 1.45);
+    tl.fromTo(q(sc, ".combo-ribbon"), { scale: 0, opacity: 0, y: 30 }, { scale: 1, opacity: 1, y: 0, duration: 0.38, ease: "back.out(2)" }, S + 1.8);
+    tl.to(q(sc, ".combo-price"), { rotation: -1, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 6 }, S + 2.2);
+    qa(sc, ".ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 100 }, { scale: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, S + 0.06 + i * 0.09);
+      const bn = fig.querySelector(".ch-bounce");
+      if (bn) tl.fromTo(bn, { y: 0 }, { y: -14, duration: 0.42, ease: "sine.inOut", yoyo: true, repeat: Math.floor((D - 1) / 0.84) }, S + 0.72 + i * 0.12);
+    });
+    qa(sc, ".balloon-slot").forEach((slot, i) => {
+      tl.fromTo(slot, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.9)" }, S + 0.2 + i * 0.09);
+    });
+  });
+
+  // ---------- Advice ----------
+  document.querySelectorAll('.scene[data-kind="advice"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    tl.fromTo(q(sc, ".stage"), { scale: 1.0, y: 0 }, { scale: 1.045, y: -14, duration: D, ease: "none" }, S);
+    tl.fromTo(q(sc, ".adv-head"), { scale: 1.2, opacity: 1, y: 40 }, { scale: 1, opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, S);
+    tl.fromTo(q(sc, ".adv-title"), { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, S + 0.08);
+    qa(sc, ".adv-item").forEach((item, i) => {
+      const at = S + 0.18 + i * 0.3;
+      tl.fromTo(item, { scale: 0.72, y: 80, opacity: 0, rotation: i % 2 ? 5 : -5 }, { scale: 1, y: 0, opacity: 1, rotation: 0, duration: 0.42, ease: "back.out(1.6)" }, at);
+      tl.fromTo(item.querySelector(".price-tag"), { scale: 0, rotation: -14 }, { scale: 1, rotation: -2, duration: 0.36, ease: "back.out(2.1)" }, at + 0.13);
+      tl.fromTo(item.querySelector(".icon-tile"), { scale: 0, rotation: -25 }, { scale: 1, rotation: 0, duration: 0.34, ease: "back.out(2)" }, at + 0.07);
+    });
+    qa(sc, ".ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 100 }, { scale: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, S + 0.06 + i * 0.09);
+      const bn = fig.querySelector(".ch-bounce");
+      if (bn) tl.fromTo(bn, { y: 0 }, { y: -12, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 4 }, S + 0.72 + i * 0.1);
+    });
+  });
+
+  // ---------- CTA ----------
+  document.querySelectorAll('.scene[data-kind="cta"]').forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    const D = parseFloat(sc.dataset.duration);
+    tl.fromTo(q(sc, ".stage"), { scale: 1.0, y: 0 }, { scale: 1.05, y: -18, duration: D, ease: "none" }, S);
+    tl.fromTo(q(sc, ".cta-logo"), { scale: 0.45, rotation: -24, opacity: 1 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.56, ease: "back.out(1.8)" }, S);
+    tl.fromTo(q(sc, ".cta-channel"), { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "power3.out" }, S + 0.1);
+    tl.fromTo(q(sc, ".cta-shop"), { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "power3.out" }, S + 0.2);
+    tl.fromTo(q(sc, ".cta-btn"), { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(2)" }, S + 0.36);
+    tl.fromTo(q(sc, ".cta-sub"), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, S + 0.56);
+    tl.to(q(sc, ".cta-btn"), { scale: 1.05, duration: 0.34, ease: "sine.inOut", yoyo: true, repeat: 8 }, S + 1.6);
+    qa(sc, ".cta-chars .ch-figure").forEach((fig, i) => {
+      tl.fromTo(fig, { scale: 0, y: 110 }, { scale: 1, y: 0, duration: 0.48, ease: "back.out(1.6)" }, S + 0.14 + i * 0.07);
+      const bn = fig.querySelector(".ch-bounce");
+      if (bn) tl.fromTo(bn, { y: 0 }, { y: -12, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: Math.floor((D - 1.2) / 0.8), stagger: 0.07 }, S + 0.9);
+    });
+    qa(sc, ".balloon-slot").forEach((slot, i) => {
+      tl.fromTo(slot, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.9)" }, S + 0.1 + i * 0.08);
+    });
+    tl.to(q(sc, ".cta-logo"), { scale: 1.04, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: 5 }, S + 0.9);
+  });
+
+  // ---------- Captions (yellow, black outline) ----------
+  document.querySelectorAll(".scene").forEach((sc) => {
+    const S = parseFloat(sc.dataset.start);
+    qa(sc, ".cap").forEach((cap) => {
+      const at = parseFloat(cap.dataset.at);
+      const until = cap.dataset.until ? parseFloat(cap.dataset.until) : null;
+      const txt = cap.querySelector(".cap-text");
+      tl.set(cap, { opacity: 1 }, S + at - 0.02);
+      tl.fromTo(txt, { scale: 0.55, y: 30, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.9)" }, S + at);
+      if (until) tl.set(cap, { opacity: 0 }, S + until);
+    });
+  });
+
+  // Register only after the whole timeline is built.
+  document.fonts.ready.then(() => {
+    window.__timelines["main"] = tl;
+    if (typeof window.__hfForceTimelineRebind === "function") window.__hfForceTimelineRebind();
+  });
+})();
+
+    </script>
+  </body>
+</html>

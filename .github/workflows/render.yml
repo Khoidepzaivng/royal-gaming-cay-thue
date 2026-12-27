@@ -1,0 +1,62 @@
+name: Render video tren server (mien phi)
+
+on:
+  # Bam "Run workflow" trong tab Actions de render bat cu luc nao
+  workflow_dispatch:
+  # Tu dong render khi index.html / assets thay doi
+  push:
+    branches: [main, master]
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'hyperframes.json'
+      - '.github/workflows/render.yml'
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Lay file du an
+        uses: actions/checkout@v4
+
+      - name: Cai Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Cai ffmpeg + ffprobe
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+
+      - name: Chuan bi Chrome cho HyperFrames
+        env:
+          HYPERFRAMES_SKIP_SKILLS: '1'
+          HYPERFRAMES_NO_UPDATE_CHECK: '1'
+        run: npx --yes hyperframes@0.8.181 browser ensure
+
+      - name: Kiem tra noi dung (27 dich vu + combo + audio)
+        run: node tools/verify.mjs
+
+      - name: Render MP4 1080x1920 30fps (HyperFrames 0.8.181)
+        env:
+          HYPERFRAMES_SKIP_SKILLS: '1'
+          HYPERFRAMES_NO_UPDATE_CHECK: '1'
+        run: |
+          npx --yes hyperframes@0.8.181 render -o renders/royal-gaming-cay-thue-120s.mp4 --fps 30 --quality looks
+          ls -lh renders/royal-gaming-cay-thue-120s.mp4
+
+      - name: Dang file MP4 de tai ve (Artifacts)
+        uses: actions/upload-artifact@v4
+        with:
+          name: royal-gaming-cay-thue-120s
+          path: renders/royal-gaming-cay-thue-120s.mp4
+          if-no-files-found: error
+          retention-days: 14

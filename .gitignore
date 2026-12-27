@@ -1,0 +1,16 @@
+# Output render (tai ve tu GitHub Actions Artifacts, khong commit)
+renders/
+dist/
+github-upload/
+
+# Cache / tool local
+.hyperframes/
+.media/
+.motion-studio/
+assets/vo-cache/
+node_modules/
+
+# He thong
+Thumbs.db
+desktop.ini
+.DS_Store
